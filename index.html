@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b3d2e">
 <title>Auditor-Fiscal RFB 2026 · Estudo de 18 e 19/12</title>
-<meta name="description" content="Material de estudo de dois dias para o concurso de Auditor-Fiscal da Receita Federal (Edital 1/2026, FGV): teoria, resumos e questões comentadas.">
+<meta name="description" content="Material de estudo de dois dias para o concurso de Auditor-Fiscal da Receita Federal (Edital 1/2026, FGV): teoria, resumos, questões comentadas e textos legais para consulta.">
 <style>
 :root{
   --bg:#f2f5f2; --ink:#15221c; --muted:#5a6b62; --card:#ffffff;
@@ -86,6 +86,33 @@ footer{border-top:1px solid var(--line);padding:20px 0 34px;color:var(--muted);f
 footer a{color:var(--brand)}
 code{background:var(--codebg);padding:1px 5px;border-radius:5px;font-size:.9em}
 .small{font-size:.86rem;color:var(--muted)}
+
+/* --- biblioteca legal --- */
+.pill-row a.pill{text-decoration:none;background:#e3efe8;border:1px solid #c6e0d3}
+.pill-row a.pill:hover{background:#cfe5d9}
+.pill-row .pill.rotulo{background:transparent;border-color:transparent;color:var(--muted);padding-left:0}
+details.lei{margin:8px 0;border:1px solid var(--line);border-radius:10px;background:#fff;overflow:hidden}
+details.lei summary{cursor:pointer;list-style:none;padding:10px 13px;font-weight:700;color:var(--brand);font-size:.95rem;line-height:1.4;background:#f7faf8}
+details.lei summary::-webkit-details-marker{display:none}
+details.lei summary::before{content:"▸";display:inline-block;width:1em;color:var(--gold);font-size:.85rem}
+details.lei[open] summary::before{content:"▾"}
+details.lei summary b{white-space:nowrap;margin-right:4px}
+details.lei summary .st{font-weight:600;color:var(--ink)}
+details.lei .corpo-lei{padding:8px 14px 12px;border-top:1px solid var(--line);font-size:.93rem;line-height:1.58}
+details.lei .corpo-lei p{margin:7px 0}
+details.lei .corpo-lei p.inc{margin-left:12px}
+details.lei .corpo-lei p.ali{margin-left:26px}
+details.lei .corpo-lei p.par{margin-top:10px}
+details.lei:target{outline:3px solid var(--gold);border-color:var(--gold)}
+.lei-sec{margin:20px 0 6px;font-size:.8rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--brand2);border-bottom:1px solid var(--line);padding-bottom:5px;line-height:1.45}
+.lei-sec span{font-weight:600;color:var(--muted);text-transform:none;letter-spacing:0;margin-left:4px}
+.lei-sec:first-child{margin-top:8px}
+.lei-aviso{background:var(--soft);border-left:4px solid var(--brand2);border-radius:8px;padding:8px 12px;margin:9px 0;font-size:.9rem}
+.lei-btns{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 8px}
+.lei-btns button{font:inherit;font-size:.82rem;font-weight:700;color:var(--brand);background:var(--soft);border:1px solid #c6e0d3;border-radius:999px;padding:5px 12px;cursor:pointer}
+.lei-btns button:hover{background:#dcece3}
+code{overflow-wrap:anywhere;word-break:break-word}
+
 @media (min-width:640px){
   .hero h1{font-size:2.1rem}
   .schedule{grid-template-columns:repeat(3,1fr)}
@@ -121,6 +148,7 @@ code{background:var(--codebg);padding:1px 5px;border-radius:5px;font-size:.9em}
     <a href="#hoje">Hoje · 18/12</a>
     <a href="#amanha">Amanhã · 19/12</a>
     <a href="#metodo">Como estudar</a>
+    <a href="#leis">Leis</a>
     <a href="#fontes">Fontes</a>
   </div>
 </nav>
@@ -146,6 +174,7 @@ code{background:var(--codebg);padding:1px 5px;border-radius:5px;font-size:.9em}
     <span class="tag">Bloco 1 · 1h30</span><span class="tag gold">Contabilidade · 12 questões no edital</span>
     <h3>Contabilidade: Estrutura Conceitual e patrimônio</h3>
     <p class="small"><b>No edital:</b> Estrutura Conceitual (NBC TG); patrimônio, ativo, passivo e situação líquida; equação fundamental; características fundamentais e de melhoria da informação contábil; entidade que reporta versus pessoa jurídica.</p>
+    <div class="pill-row"><span class="pill rotulo">Ir para a lei:</span><a class="pill" href="#conceitual">Estrutura Conceitual</a><a class="pill" href="#lei6404-art-177">Lei 6.404, art. 177</a><a class="pill" href="#lei6404-art-178">Lei 6.404, art. 178</a><a class="pill" href="#lei6404-art-179">Lei 6.404, art. 179</a><a class="pill" href="#lei6404-art-182">Lei 6.404, art. 182</a></div>
 
     <h4>1. Para que serve a Estrutura Conceitual</h4>
     <p>É o conjunto de conceitos que sustenta a elaboração e a divulgação das demonstrações contábeis. Ela orienta o desenvolvimento das normas e o julgamento profissional, mas não substitui a norma específica de cada assunto.</p>
@@ -216,6 +245,7 @@ code{background:var(--codebg);padding:1px 5px;border-radius:5px;font-size:.9em}
     <span class="tag">Bloco 2 · 1h00</span><span class="tag gold">Direito Tributário · 12 questões no edital</span>
     <h3>Direito Tributário: competência, limitações, princípios e imunidades</h3>
     <p class="small"><b>No edital:</b> competência tributária; limitações constitucionais ao poder de tributar; imunidades; princípios constitucionais tributários; tributos: conceito, espécies, elementos e classificação.</p>
+    <div class="pill-row"><span class="pill rotulo">Ir para a lei:</span><a class="pill" href="#cf-art-145">CF, art. 145</a><a class="pill" href="#cf-art-150">CF, art. 150</a><a class="pill" href="#cf-art-151">CF, art. 151</a><a class="pill" href="#cf-art-153">CF, art. 153</a><a class="pill" href="#cf-art-155">CF, art. 155</a><a class="pill" href="#cf-art-156">CF, art. 156</a><a class="pill" href="#cf-art-195">CF, art. 195, § 6º</a><a class="pill" href="#cf-art-177">CF, art. 177, § 4º</a><a class="pill" href="#ctn-art-3">CTN, art. 3º</a><a class="pill" href="#ctn-art-4">CTN, art. 4º</a><a class="pill" href="#ctn-art-7">CTN, art. 7º</a><a class="pill" href="#ctn-art-8">CTN, art. 8º</a></div>
 
     <h4>1. Competência tributária</h4>
     <p>É a capacidade de <b>instituir tributos</b> por meio de lei, atribuída pela Constituição à União, aos Estados, ao Distrito Federal e aos Municípios (arts. 145 a 156 da CF).</p>
@@ -560,6 +590,7 @@ code{background:var(--codebg);padding:1px 5px;border-radius:5px;font-size:.9em}
     <span class="tag">Bloco 1 · 1h00</span><span class="tag gold">Contabilidade · 12 questões no edital</span>
     <h3>Contabilidade II: fatos, escrituração e balancete</h3>
     <p class="small"><b>No edital:</b> fatos contábeis e variações patrimoniais; sistema de contas, contas patrimoniais e de resultado, plano de contas; escrituração, partidas dobradas, lançamento contábil; livros obrigatórios e SPED Contábil; balancete de verificação.</p>
+    <div class="pill-row"><span class="pill rotulo">Ir para a lei:</span><a class="pill" href="#lei6404-art-176">Lei 6.404, art. 176</a><a class="pill" href="#lei6404-art-177">Lei 6.404, art. 177</a><a class="pill" href="#lei6404-art-178">Lei 6.404, art. 178</a><a class="pill" href="#lei6404-art-179">Lei 6.404, art. 179</a><a class="pill" href="#lei6404-art-180">Lei 6.404, art. 180</a><a class="pill" href="#lei6404-art-182">Lei 6.404, art. 182</a><a class="pill" href="#conceitual">Estrutura Conceitual</a></div>
 
     <h4>1. Fatos contábeis e variação do patrimônio líquido</h4>
     <div class="tablewrap narrow">
@@ -944,7 +975,7 @@ code{background:var(--codebg);padding:1px 5px;border-radius:5px;font-size:.9em}
     <span class="tag gold">Atenção</span>
     <h3>Inscrição e prova</h3>
     <ul>
-      <li><b>Inscrições:</b> de 21/12/2026 a 04/02/2027, taxa de R$ 230,00, no site <a href="https://conhecimento.fgv.br/concursos/rfb26">conhecimento.fgv.br/concursos/rfb26</a>.</li>
+      <li><b>Inscrições:</b> de 21/12/2026 a 04/02/2027, taxa de R$ 230,00, no site <code>conhecimento.fgv.br/concursos/rfb26</code> (endereço informado para quando houver acesso à internet).</li>
       <li><b>Pagamento da taxa:</b> até 05/02/2027.</li>
       <li><b>Prova:</b> data provável 21/03/2027, manhã (básicos e discursiva) e tarde (específicos).</li>
       <li><b>Meta do plano:</b> 18 h por semana, 3 h por dia de segunda a sábado, domingo livre.</li>
@@ -952,14 +983,1032 @@ code{background:var(--codebg);padding:1px 5px;border-radius:5px;font-size:.9em}
   </div>
 </section>
 
+
+<!-- ============================== LEIS E BASES LEGAIS ============================== -->
+<section id="leis">
+  <div class="dayhead">
+    <div class="kicker">Consulta rápida</div>
+    <h2>Leis e bases legais</h2>
+    <p>Os textos legais ficam dentro do próprio site, para consultar sem sair do GitHub e sem internet.</p>
+  </div>
+
+  <article class="card" id="leis-guia">
+    <span class="tag">Guia de consulta</span>
+    <h3>Como usar esta biblioteca</h3>
+    <p>Os artigos abaixo foram transcritos do texto compilado do portal do Planalto em 18/12/2026. Para deixar a leitura limpa, foram retiradas apenas as notas de alteração (como "Redação dada pela EC nº 42/2003") e as redações antigas tachadas. A redação vigente foi mantida. Onde o Planalto preserva a grafia antiga do CTN (por exemplo, "sôbre" e "eqüidade"), o texto foi mantido como está.</p>
+    <p>Toque em um artigo para abrir. Os atalhos abaixo abrem o artigo e rolam até ele. O quadro de Estrutura Conceitual é um resumo de estudo, não a transcrição oficial, porque a Estrutura Conceitual é pronunciamento do CPC e do CFC, não lei.</p>
+    <div class="tablewrap narrow">
+      <table>
+        <tr><th>Assunto</th><th>Onde ler</th></tr>
+        <tr><td>Competência e espécies de tributos</td><td><a href="#cf-art-145">CF, art. 145</a></td></tr>
+        <tr><td>Limitações ao poder de tributar e imunidades</td><td><a href="#cf-art-150">CF, art. 150</a> · <a href="#cf-art-151">art. 151</a> · <a href="#cf-art-152">art. 152</a></td></tr>
+        <tr><td>Exceções à anterioridade de exercício e à noventena</td><td><a href="#cf-art-150">CF, art. 150, § 1º</a></td></tr>
+        <tr><td>Imunidade recíproca e suas extensões</td><td><a href="#cf-art-150">CF, art. 150, §§ 2º a 4º</a></td></tr>
+        <tr><td>Contribuições da seguridade social</td><td><a href="#cf-art-195">CF, art. 195, § 6º</a></td></tr>
+        <tr><td>CIDE-combustíveis</td><td><a href="#cf-art-177">CF, art. 177, § 4º</a></td></tr>
+        <tr><td>Conceito de tributo, natureza e espécies</td><td><a href="#ctn-art-3">CTN, arts. 3º a 5º</a></td></tr>
+        <tr><td>Competência tributária</td><td><a href="#ctn-art-6">CTN, arts. 6º a 8º</a></td></tr>
+        <tr><td>Legislação tributária, lei e normas complementares</td><td><a href="#ctn-art-96">CTN, arts. 96 a 100</a></td></tr>
+        <tr><td>Vigência e aplicação no tempo</td><td><a href="#ctn-art-101">CTN, arts. 101 a 106</a></td></tr>
+        <tr><td>Interpretação e integração da legislação</td><td><a href="#ctn-art-107">CTN, arts. 107 a 112</a></td></tr>
+        <tr><td>Demonstrações financeiras e escrituração</td><td><a href="#lei6404-art-176">Lei 6.404, arts. 176 e 177</a></td></tr>
+        <tr><td>Balanço patrimonial e grupos de contas</td><td><a href="#lei6404-art-178">Lei 6.404, arts. 178 a 180</a></td></tr>
+        <tr><td>Patrimônio líquido</td><td><a href="#lei6404-art-181">Lei 6.404, arts. 181 e 182</a></td></tr>
+        <tr><td>Estrutura Conceitual para Relatório Financeiro</td><td><a href="#conceitual">Resumo (não é lei)</a></td></tr>
+      </table>
+    </div>
+    <p class="small"><b>Cobertura deste material de dois dias:</b> Constituição Federal (arts. 145 a 162, 177 e 195), Código Tributário Nacional (arts. 1º a 8º e 96 a 112), Lei 6.404/1976 (arts. 176 a 182) e Estrutura Conceitual. Outras leis do edital, como a LGPD e a Lei de Acesso à Informação, entram nas próximas semanas.</p>
+    <div class="pill-row">
+      <a class="pill" href="#cf">CF/1988</a>
+      <a class="pill" href="#ctn">CTN</a>
+      <a class="pill" href="#lei6404">Lei 6.404/1976</a>
+      <a class="pill" href="#conceitual">Estrutura Conceitual</a>
+      <a class="pill" href="#hoje">Voltar ao estudo</a>
+    </div>
+  </article>
+
+  <!-- CONSTITUICAO FEDERAL -->
+  <article class="card" id="cf">
+    <span class="tag gold">Constituição Federal</span>
+    <h3>Constituição Federal de 1988</h3>
+    <p class="small">Título VI, Capítulo I, Seção I do Sistema Tributário Nacional (arts. 145 a 162) e os arts. 177 e 195, usados nos blocos de Direito Tributário. Texto compilado do portal do Planalto, na versão disponível em 18/12/2026.</p>
+    <div class="lei-btns"><button type="button" data-leis="cf-artigos" data-acao="abrir">Abrir os 27 artigos</button><button type="button" data-leis="cf-artigos" data-acao="fechar">Fechar todos</button></div>
+    <div id="cf-artigos">
+<h4 class="lei-sec" id="cf-sec-1">Seção I · Disposições gerais <span>arts. 145 a 149-C</span></h4>
+      <details class="lei" id="cf-art-145">
+        <summary><b>Art. 145</b> <span class="st">Competência e espécies de tributos</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">A União, os Estados, o Distrito Federal e os Municípios poderão instituir os seguintes tributos:</p>
+          <p class="inc">I - impostos;</p>
+          <p class="inc">II - taxas, em razão do exercício do poder de polícia ou pela utilização, efetiva ou potencial, de serviços públicos específicos e divisíveis, prestados ao contribuinte ou postos a sua disposição;</p>
+          <p class="inc">III - contribuição de melhoria, decorrente de obras públicas.</p>
+          <p class="par">§ 1º Sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte, facultado à administração tributária, especialmente para conferir efetividade a esses objetivos, identificar, respeitados os direitos individuais e nos termos da lei, o patrimônio, os rendimentos e as atividades econômicas do contribuinte.</p>
+          <p class="par">§ 2º As taxas não poderão ter base de cálculo própria de impostos.</p>
+          <p class="par">§ 3º O Sistema Tributário Nacional deve observar os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente.</p>
+          <p class="par">§ 4º As alterações na legislação tributária buscarão atenuar efeitos regressivos.</p>
+        </div>
+      </details>
+      <details class="lei" id="cf-art-146">
+        <summary><b>Art. 146</b> <span class="st">Lei complementar em matéria tributária</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Cabe à lei complementar:</p>
+          <p class="inc">I - dispor sobre conflitos de competência, em matéria tributária, entre a União, os Estados, o Distrito Federal e os Municípios;</p>
+          <p class="inc">II - regular as limitações constitucionais ao poder de tributar;</p>
+          <p class="inc">III - estabelecer normas gerais em matéria de legislação tributária, especialmente sobre:</p>
+          <p class="ali">a) definição de tributos e de suas espécies, bem como, em relação aos impostos discriminados nesta Constituição, a dos respectivos fatos geradores, bases de cálculo e contribuintes;</p>
+          <p class="ali">b) obrigação, lançamento, crédito, prescrição e decadência tributários;</p>
+          <p class="ali">c) adequado tratamento tributário ao ato cooperativo praticado pelas sociedades cooperativas, inclusive em relação aos tributos previstos nos arts. 156-A e 195, V;</p>
+          <p class="ali">d) definição de tratamento diferenciado e favorecido para as microempresas e para as empresas de pequeno porte, inclusive regimes especiais ou simplificados no caso dos impostos previstos nos arts. 155, II, e 156-A, das contribuições sociais previstas no art. 195, I e V, e § 12 e da contribuição a que se refere o art. 239.</p>
+          <p class="par">§ 1º A lei complementar de que trata o inciso III, d, também poderá instituir um regime único de arrecadação dos impostos e contribuições da União, dos Estados, do Distrito Federal e dos Municípios, observado que:</p>
+          <p class="inc">I - será opcional para o contribuinte;</p>
+          <p class="inc">II - poderão ser estabelecidas condições de enquadramento diferenciadas por Estado;</p>
+          <p class="inc">III - o recolhimento será unificado e centralizado e a distribuição da parcela de recursos pertencentes aos respectivos entes federados será imediata, vedada qualquer retenção ou condicionamento;</p>
+          <p class="inc">IV - a arrecadação, a fiscalização e a cobrança poderão ser compartilhadas pelos entes federados, adotado cadastro nacional único de contribuintes.</p>
+          <p class="par">§ 2º É facultado ao optante pelo regime único de que trata o § 1º apurar e recolher os tributos previstos nos arts. 156-A e 195, V, nos termos estabelecidos nesses artigos, hipótese em que as parcelas a eles relativas não serão cobradas pelo regime único.</p>
+          <p class="par">§ 3º Na hipótese de o recolhimento dos tributos previstos nos arts. 156-A e 195, V, ser realizado por meio do regime único de que trata o § 1º, enquanto perdurar a opção:</p>
+          <p class="inc">I - não será permitida a apropriação de créditos dos tributos previstos nos arts. 156-A e 195, V, pelo contribuinte optante pelo regime único; e</p>
+          <p class="inc">II - será permitida a apropriação de créditos dos tributos previstos nos arts. 156-A e 195, V, pelo adquirente não optante pelo regime único de que trata o § 1º de bens materiais ou imateriais, inclusive direitos, e de serviços do optante, em montante equivalente ao cobrado por meio do regime único.</p>
+        </div>
+      </details>
+      <details class="lei" id="cf-art-146-a">
+        <summary><b>Art. 146-A</b> <span class="st">Critérios especiais para prevenir desequilíbrio da concorrência</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Lei complementar poderá estabelecer critérios especiais de tributação, com o objetivo de prevenir desequilíbrios da concorrência, sem prejuízo da competência de a União, por lei, estabelecer normas de igual objetivo.</p>
+        </div>
+      </details>
+      <details class="lei" id="cf-art-147">
+        <summary><b>Art. 147</b> <span class="st">Impostos em Território Federal</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Competem à União, em Território Federal, os impostos estaduais e, se o Território não for dividido em Municípios, cumulativamente, os impostos municipais; ao Distrito Federal cabem os impostos municipais.</p>
+        </div>
+      </details>
+      <details class="lei" id="cf-art-148">
+        <summary><b>Art. 148</b> <span class="st">Empréstimo compulsório</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">A União, mediante lei complementar, poderá instituir empréstimos compulsórios:</p>
+          <p class="inc">I - para atender a despesas extraordinárias, decorrentes de calamidade pública, de guerra externa ou sua iminência;</p>
+          <p class="inc">II - no caso de investimento público de caráter urgente e de relevante interesse nacional, observado o disposto no art. 150, III, "b".</p>
+          <p class="par">Parágrafo único. A aplicação dos recursos provenientes de empréstimo compulsório será vinculada à despesa que fundamentou sua instituição.</p>
+        </div>
+      </details>
+      <details class="lei" id="cf-art-149">
+        <summary><b>Art. 149</b> <span class="st">Contribuições sociais, de intervenção no domínio econômico e de interesse de categorias</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Compete exclusivamente à União instituir contribuições sociais, de intervenção no domínio econômico e de interesse das categorias profissionais ou econômicas, como instrumento de sua atuação nas respectivas áreas, observado o disposto nos arts. 146, III, e 150, I e III, e sem prejuízo do previsto no art. 195, § 6º, relativamente às contribuições a que alude o dispositivo.</p>
+          <p class="par">§ 1º A União, os Estados, o Distrito Federal e os Municípios instituirão, por meio de lei, contribuições para custeio de regime próprio de previdência social, cobradas dos servidores ativos, dos aposentados e dos pensionistas, que poderão ter alíquotas progressivas de acordo com o valor da base de contribuição ou dos proventos de aposentadoria e de pensões.</p>
+          <p class="par">§ 1º-A. Quando houver deficit atuarial, a contribuição ordinária dos aposentados e pensionistas poderá incidir sobre o valor dos proventos de aposentadoria e de pensões que supere o salário-mínimo.</p>
+          <p class="par">§ 1º-B. Demonstrada a insuficiência da medida prevista no § 1º-A para equacionar o deficit atuarial, é facultada a instituição de contribuição extraordinária, no âmbito da União, dos servidores públicos ativos, dos aposentados e dos pensionistas.</p>
+          <p class="par">§ 1º-C. A contribuição extraordinária de que trata o § 1º-B deverá ser instituída simultaneamente com outras medidas para equacionamento do deficit e vigorará por período determinado, contado da data de sua instituição.</p>
+          <p class="par">§ 2º As contribuições sociais e de intervenção no domínio econômico de que trata o caput deste artigo:</p>
+          <p class="inc">I - não incidirão sobre as receitas decorrentes de exportação;</p>
+          <p class="inc">II - incidirão também sobre a importação de produtos estrangeiros ou serviços;</p>
+          <p class="inc">III - poderão ter alíquotas:</p>
+          <p class="ali">a) ad valorem, tendo por base o faturamento, a receita bruta ou o valor da operação e, no caso de importação, o valor aduaneiro;</p>
+          <p class="ali">b) específica, tendo por base a unidade de medida adotada.</p>
+          <p class="par">§ 3º A pessoa natural destinatária das operações de importação poderá ser equiparada a pessoa jurídica, na forma da lei.</p>
+          <p class="par">§ 4º A lei definirá as hipóteses em que as contribuições incidirão uma única vez.</p>
+          <p class="par">§ 5º A União instituirá contribuição de intervenção no domínio econômico relativa a agentes econômicos de grande porte que prestem serviços digitais, destinada a prevenir e reduzir riscos decorrentes da exploração econômica da atenção, da intermediação ou dos dados de usuários no mercado brasileiro, observado o disposto no § 2º deste artigo e aplicando-se o disposto no inciso I do § 4º do art. 177 desta Constituição.</p>
+        </div>
+      </details>
+      <details class="lei" id="cf-art-149-a">
+        <summary><b>Art. 149-A</b> <span class="st">Contribuição para iluminação pública e monitoramento de logradouros</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Os Municípios e o Distrito Federal poderão instituir contribuição, na forma das respectivas leis, para o custeio, a expansão e a melhoria do serviço de iluminação pública e de sistemas de monitoramento para segurança e preservação de logradouros públicos, observado o disposto no art. 150, I e III.</p>
+          <p class="par">Parágrafo único. É facultada a cobrança da contribuição a que se refere o caput, na fatura de consumo de energia elétrica.</p>
+        </div>
+      </details>
+      <details class="lei" id="cf-art-149-b">
+        <summary><b>Art. 149-B</b> <span class="st">Regras comuns ao IBS e à CBS</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Os tributos previstos nos arts. 156-A e 195, V, observarão as mesmas regras em relação a:</p>
+          <p class="inc">I - fatos geradores, bases de cálculo, hipóteses de não incidência e sujeitos passivos;</p>
+          <p class="inc">II - imunidades;</p>
+          <p class="inc">III - regimes específicos, diferenciados ou favorecidos de tributação;</p>
+          <p class="inc">IV - regras de não cumulatividade e de creditamento.</p>
+          <p class="par">Parágrafo único. Os tributos de que trata o caput observarão as imunidades previstas no art. 150, VI, não se aplicando a ambos os tributos o disposto no art. 195, § 7º.</p>
+        </div>
+      </details>
+      <details class="lei" id="cf-art-149-c">
+        <summary><b>Art. 149-C</b> <span class="st">IBS e CBS nas operações contratadas pela administração pública</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">O produto da arrecadação do imposto previsto no art. 156-A e da contribuição prevista no art. 195, V, incidentes sobre operações contratadas pela administração pública direta, por autarquias e por fundações públicas, inclusive suas importações, será integralmente destinado ao ente federativo contratante, mediante redução a zero das alíquotas do imposto e da contribuição devidos aos demais entes e equivalente elevação da alíquota do tributo devido ao ente contratante.</p>
+          <p class="par">§ 1º As operações de que trata o caput poderão ter alíquotas reduzidas de modo uniforme, nos termos de lei complementar.</p>
+          <p class="par">§ 2º Lei complementar poderá prever hipóteses em que não se aplicará o disposto no caput e no § 1º.</p>
+          <p class="par">§ 3º Nas importações efetuadas pela administração pública direta, por autarquias e por fundações públicas, o disposto no art. 150, VI, "a", será implementado na forma do disposto no caput e no § 1º, assegurada a igualdade de tratamento em relação às aquisições internas.</p>
+        </div>
+      </details>
+      <h4 class="lei-sec" id="cf-sec-2">Seção II · Das limitações do poder de tributar <span>arts. 150 a 152</span></h4>
+      <details class="lei" id="cf-art-150">
+        <summary><b>Art. 150</b> <span class="st">Limitações ao poder de tributar e imunidades</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:</p>
+          <p class="inc">I - exigir ou aumentar tributo sem lei que o estabeleça;</p>
+          <p class="inc">II - instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;</p>
+          <p class="inc">III - cobrar tributos:</p>
+          <p class="ali">a) em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído ou aumentado;</p>
+          <p class="ali">b) no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou;</p>
+          <p class="ali">c) antes de decorridos noventa dias da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea b;</p>
+          <p class="inc">IV - utilizar tributo com efeito de confisco;</p>
+          <p class="inc">V - estabelecer limitações ao tráfego de pessoas ou bens, por meio de tributos interestaduais ou intermunicipais, ressalvada a cobrança de pedágio pela utilização de vias conservadas pelo Poder Público;</p>
+          <p class="inc">VI - instituir impostos sobre:</p>
+          <p class="ali">a) patrimônio, renda ou serviços, uns dos outros;</p>
+          <p class="ali">b) entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes;</p>
+          <p class="ali">c) patrimônio, renda ou serviços dos partidos políticos, inclusive suas fundações, das entidades sindicais dos trabalhadores, das instituições de educação e de assistência social, sem fins lucrativos, atendidos os requisitos da lei;</p>
+          <p class="ali">d) livros, jornais, periódicos e o papel destinado a sua impressão.</p>
+          <p class="ali">e) fonogramas e videofonogramas musicais produzidos no Brasil contendo obras musicais ou literomusicais de autores brasileiros e/ou obras em geral interpretadas por artistas brasileiros bem como os suportes materiais ou arquivos digitais que os contenham, salvo na etapa de replicação industrial de mídias ópticas de leitura a laser.</p>
+          <p class="par">§ 1º A vedação do inciso III, b, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, IV e V; e 154, II; e a vedação do inciso III, c, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, III e V; e 154, II, nem à fixação da base de cálculo dos impostos previstos nos arts. 155, III, e 156, I.</p>
+          <p class="par">§ 2º A vedação do inciso VI, "a", é extensiva às autarquias e às fundações instituídas e mantidas pelo poder público e à empresa pública prestadora de serviço postal, no que se refere ao patrimônio, à renda e aos serviços vinculados a suas finalidades essenciais ou às delas decorrentes.</p>
+          <p class="par">§ 3º - As vedações do inciso VI, "a", e do parágrafo anterior não se aplicam ao patrimônio, à renda e aos serviços, relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário, nem exonera o promitente comprador da obrigação de pagar imposto relativamente ao bem imóvel.</p>
+          <p class="par">§ 4º - As vedações expressas no inciso VI, alíneas "b" e "c", compreendem somente o patrimônio, a renda e os serviços, relacionados com as finalidades essenciais das entidades nelas mencionadas.</p>
+          <p class="par">§ 5º - A lei determinará medidas para que os consumidores sejam esclarecidos acerca dos impostos que incidam sobre mercadorias e serviços.</p>
+          <p class="par">§ 6º Qualquer subsídio ou isenção, redução de base de cálculo, concessão de crédito presumido, anistia ou remissão, relativos a impostos, taxas ou contribuições, só poderá ser concedido mediante lei específica, federal, estadual ou municipal, que regule exclusivamente as matérias acima enumeradas ou o correspondente tributo ou contribuição, sem prejuízo do disposto no art. 155, § 2.º, XII, g.</p>
+          <p class="par">§ 7º A lei poderá atribuir a sujeito passivo de obrigação tributária a condição de responsável pelo pagamento de imposto ou contribuição, cujo fato gerador deva ocorrer posteriormente, assegurada a imediata e preferencial restituição da quantia paga, caso não se realize o fato gerador presumido.</p>
+          <p class="lei-aviso"><b>Dica de leitura:</b> o § 1º traz as exceções à anterioridade de exercício (alínea b) e à noventena (alínea c). Compare com o art. 195, § 6º, e com o art. 177, § 4º, transcritos no fim desta seção.</p>
+        </div>
+      </details>
+      <details class="lei" id="cf-art-151">
+        <summary><b>Art. 151</b> <span class="st">Vedações à União</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">É vedado à União:</p>
+          <p class="inc">I - instituir tributo que não seja uniforme em todo o território nacional ou que implique distinção ou preferência em relação a Estado, ao Distrito Federal ou a Município, em detrimento de outro, admitida a concessão de incentivos fiscais destinados a promover o equilíbrio do desenvolvimento sócio-econômico entre as diferentes regiões do País;</p>
+          <p class="inc">II - tributar a renda das obrigações da dívida pública dos Estados, do Distrito Federal e dos Municípios, bem como a remuneração e os proventos dos respectivos agentes públicos, em níveis superiores aos que fixar para suas obrigações e para seus agentes;</p>
+          <p class="inc">III - instituir isenções de tributos da competência dos Estados, do Distrito Federal ou dos Municípios.</p>
+        </div>
+      </details>
+      <details class="lei" id="cf-art-152">
+        <summary><b>Art. 152</b> <span class="st">Vedação de diferença tributária por procedência ou destino</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">É vedado aos Estados, ao Distrito Federal e aos Municípios estabelecer diferença tributária entre bens e serviços, de qualquer natureza, em razão de sua procedência ou destino.</p>
+        </div>
+      </details>
+      <h4 class="lei-sec" id="cf-sec-3">Seção III · Dos impostos da União <span>arts. 153 e 154</span></h4>
+      <details class="lei" id="cf-art-153">
+        <summary><b>Art. 153</b> <span class="st">Impostos da União</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Compete à União instituir impostos sobre:</p>
+          <p class="inc">I - importação de produtos estrangeiros;</p>
+          <p class="inc">II - exportação, para o exterior, de produtos nacionais ou nacionalizados;</p>
+          <p class="inc">III - renda e proventos de qualquer natureza;</p>
+          <p class="inc">IV - produtos industrializados;</p>
+          <p class="inc">V - operações de crédito, câmbio e seguro, ou relativas a títulos ou valores mobiliários;</p>
+          <p class="inc">VI - propriedade territorial rural;</p>
+          <p class="inc">VII - grandes fortunas, nos termos de lei complementar.</p>
+          <p class="inc">VIII - produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente, nos termos de lei complementar.</p>
+          <p class="par">§ 1º É facultado ao Poder Executivo, atendidas as condições e os limites estabelecidos em lei, alterar as alíquotas dos impostos enumerados nos incisos I, II, IV e V.</p>
+          <p class="par">§ 2º O imposto previsto no inciso III:</p>
+          <p class="inc">I - será informado pelos critérios da generalidade, da universalidade e da progressividade, na forma da lei;</p>
+          <p class="par">§ 3º O imposto previsto no inciso IV:</p>
+          <p class="inc">I - será seletivo, em função da essencialidade do produto;</p>
+          <p class="inc">II - será não-cumulativo, compensando-se o que for devido em cada operação com o montante cobrado nas anteriores;</p>
+          <p class="inc">III - não incidirá sobre produtos industrializados destinados ao exterior.</p>
+          <p class="inc">IV - terá reduzido seu impacto sobre a aquisição de bens de capital pelo contribuinte do imposto, na forma da lei.</p>
+          <p class="par">§ 4º O imposto previsto no inciso VI do caput:</p>
+          <p class="inc">I - será progressivo e terá suas alíquotas fixadas de forma a desestimular a manutenção de propriedades improdutivas;</p>
+          <p class="inc">II - não incidirá sobre pequenas glebas rurais, definidas em lei, quando as explore o proprietário que não possua outro imóvel;</p>
+          <p class="inc">III - será fiscalizado e cobrado pelos Municípios que assim optarem, na forma da lei, desde que não implique redução do imposto ou qualquer outra forma de renúncia fiscal.</p>
+          <p class="par">§ 5º O ouro, quando definido em lei como ativo financeiro ou instrumento cambial, sujeita-se exclusivamente à incidência do imposto de que trata o inciso V do "caput" deste artigo, devido na operação de origem; a alíquota mínima será de um por cento, assegurada a transferência do montante da arrecadação nos seguintes termos:</p>
+          <p class="inc">I - trinta por cento para o Estado, o Distrito Federal ou o Território, conforme a origem;</p>
+          <p class="inc">II - setenta por cento para o Município de origem.</p>
+          <p class="par">§ 6º O imposto previsto no inciso VIII do caput deste artigo:</p>
+          <p class="inc">I - não incidirá sobre as exportações nem sobre as operações com energia elétrica e com telecomunicações;</p>
+          <p class="inc">II - incidirá uma única vez sobre o bem ou serviço;</p>
+          <p class="inc">III - não integrará sua própria base de cálculo;</p>
+          <p class="inc">IV - integrará a base de cálculo dos tributos previstos nos arts. 155, II, 156, III, 156-A e 195, V;</p>
+          <p class="inc">V - poderá ter o mesmo fato gerador e base de cálculo de outros tributos;</p>
+          <p class="inc">VI - terá suas alíquotas fixadas em lei ordinária, podendo ser específicas, por unidade de medida adotada, ou ad valorem;</p>
+          <p class="inc">VII - na extração, o imposto será cobrado independentemente da destinação, caso em que a alíquota máxima corresponderá a 1% (um por cento) do valor de mercado do produto.</p>
+        </div>
+      </details>
+      <details class="lei" id="cf-art-154">
+        <summary><b>Art. 154</b> <span class="st">Impostos residuais e extraordinários de guerra</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">A União poderá instituir:</p>
+          <p class="inc">I - mediante lei complementar, impostos não previstos no artigo anterior, desde que sejam não-cumulativos e não tenham fato gerador ou base de cálculo próprios dos discriminados nesta Constituição;</p>
+          <p class="inc">II - na iminência ou no caso de guerra externa, impostos extraordinários, compreendidos ou não em sua competência tributária, os quais serão suprimidos, gradativamente, cessadas as causas de sua criação.</p>
+        </div>
+      </details>
+      <h4 class="lei-sec" id="cf-sec-4">Seção IV · Dos impostos dos Estados e do Distrito Federal <span>art. 155</span></h4>
+      <details class="lei" id="cf-art-155">
+        <summary><b>Art. 155</b> <span class="st">Impostos dos Estados e do Distrito Federal</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Compete aos Estados e ao Distrito Federal instituir impostos sobre:</p>
+          <p class="inc">I - transmissão causa mortis e doação, de quaisquer bens ou direitos;</p>
+          <p class="inc">II - operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior;</p>
+          <p class="inc">III - propriedade de veículos automotores.</p>
+          <p class="par">§ 1º O imposto previsto no inciso I:</p>
+          <p class="inc">I - relativamente a bens imóveis e respectivos direitos, compete ao Estado da situação do bem, ou ao Distrito Federal;</p>
+          <p class="inc">II - relativamente a bens móveis, títulos e créditos, compete ao Estado onde era domiciliado o de cujus, ou tiver domicílio o doador, ou ao Distrito Federal;</p>
+          <p class="inc">III - terá competência para sua instituição regulada por lei complementar:</p>
+          <p class="ali">a) se o doador tiver domicilio ou residência no exterior;</p>
+          <p class="ali">b) se o de cujus possuía bens, era residente ou domiciliado ou teve o seu inventário processado no exterior;</p>
+          <p class="inc">IV - terá suas alíquotas máximas fixadas pelo Senado Federal;</p>
+          <p class="inc">V - não incidirá sobre as doações destinadas, no âmbito do Poder Executivo da União, a projetos socioambientais ou destinados a mitigar os efeitos das mudanças climáticas e às instituições federais de ensino.</p>
+          <p class="inc">VI - será progressivo em razão do valor do quinhão, do legado ou da doação;</p>
+          <p class="inc">VII - não incidirá sobre as transmissões e as doações para as instituições sem fins lucrativos com finalidade de relevância pública e social, inclusive as organizações assistenciais e beneficentes de entidades religiosas e institutos científicos e tecnológicos, e por elas realizadas na consecução dos seus objetivos sociais, observadas as condições estabelecidas em lei complementar.</p>
+          <p class="par">§ 2º O imposto previsto no inciso II atenderá ao seguinte:</p>
+          <p class="inc">I - será não-cumulativo, compensando-se o que for devido em cada operação relativa à circulação de mercadorias ou prestação de serviços com o montante cobrado nas anteriores pelo mesmo ou outro Estado ou pelo Distrito Federal;</p>
+          <p class="inc">II - a isenção ou não-incidência, salvo determinação em contrário da legislação:</p>
+          <p class="ali">a) não implicará crédito para compensação com o montante devido nas operações ou prestações seguintes;</p>
+          <p class="ali">b) acarretará a anulação do crédito relativo às operações anteriores;</p>
+          <p class="inc">III - poderá ser seletivo, em função da essencialidade das mercadorias e dos serviços;</p>
+          <p class="inc">IV - resolução do Senado Federal, de iniciativa do Presidente da República ou de um terço dos Senadores, aprovada pela maioria absoluta de seus membros, estabelecerá as alíquotas aplicáveis às operações e prestações, interestaduais e de exportação;</p>
+          <p class="inc">V - é facultado ao Senado Federal:</p>
+          <p class="ali">a) estabelecer alíquotas mínimas nas operações internas, mediante resolução de iniciativa de um terço e aprovada pela maioria absoluta de seus membros;</p>
+          <p class="ali">b) fixar alíquotas máximas nas mesmas operações para resolver conflito específico que envolva interesse de Estados, mediante resolução de iniciativa da maioria absoluta e aprovada por dois terços de seus membros;</p>
+          <p class="inc">VI - salvo deliberação em contrário dos Estados e do Distrito Federal, nos termos do disposto no inciso XII, "g", as alíquotas internas, nas operações relativas à circulação de mercadorias e nas prestações de serviços, não poderão ser inferiores às previstas para as operações interestaduais;</p>
+          <p class="inc">VII - nas operações e prestações que destinem bens e serviços a consumidor final, contribuinte ou não do imposto, localizado em outro Estado, adotar-se-á a alíquota interestadual e caberá ao Estado de localização do destinatário o imposto correspondente à diferença entre a alíquota interna do Estado destinatário e a alíquota interestadual; (Produção de efeito)</p>
+          <p class="ali">a) (revogada);</p>
+          <p class="ali">b) (revogada);</p>
+          <p class="inc">VIII - a responsabilidade pelo recolhimento do imposto correspondente à diferença entre a alíquota interna e a interestadual de que trata o inciso VII será atribuída: (Produção de efeito)</p>
+          <p class="ali">a) ao destinatário, quando este for contribuinte do imposto;</p>
+          <p class="ali">b) ao remetente, quando o destinatário não for contribuinte do imposto;</p>
+          <p class="inc">IX - incidirá também:</p>
+          <p class="ali">a) sobre a entrada de bem ou mercadoria importados do exterior por pessoa física ou jurídica, ainda que não seja contribuinte habitual do imposto, qualquer que seja a sua finalidade, assim como sobre o serviço prestado no exterior, cabendo o imposto ao Estado onde estiver situado o domicílio ou o estabelecimento do destinatário da mercadoria, bem ou serviço;</p>
+          <p class="ali">b) sobre o valor total da operação, quando mercadorias forem fornecidas com serviços não compreendidos na competência tributária dos Municípios;</p>
+          <p class="inc">X - não incidirá:</p>
+          <p class="ali">a) sobre operações que destinem mercadorias para o exterior, nem sobre serviços prestados a destinatários no exterior, assegurada a manutenção e o aproveitamento do montante do imposto cobrado nas operações e prestações anteriores;</p>
+          <p class="ali">b) sobre operações que destinem a outros Estados petróleo, inclusive lubrificantes, combustíveis líquidos e gasosos dele derivados, e energia elétrica;</p>
+          <p class="ali">c) sobre o ouro, nas hipóteses definidas no art. 153, § 5º;</p>
+          <p class="ali">d) nas prestações de serviço de comunicação nas modalidades de radiodifusão sonora e de sons e imagens de recepção livre e gratuita;</p>
+          <p class="inc">XI - não compreenderá, em sua base de cálculo, o montante do imposto sobre produtos industrializados, quando a operação, realizada entre contribuintes e relativa a produto destinado à industrialização ou à comercialização, configure fato gerador dos dois impostos;</p>
+          <p class="inc">XII - cabe à lei complementar:</p>
+          <p class="ali">a) definir seus contribuintes;</p>
+          <p class="ali">b) dispor sobre substituição tributária;</p>
+          <p class="ali">c) disciplinar o regime de compensação do imposto;</p>
+          <p class="ali">d) fixar, para efeito de sua cobrança e definição do estabelecimento responsável, o local das operações relativas à circulação de mercadorias e das prestações de serviços;</p>
+          <p class="ali">e) excluir da incidência do imposto, nas exportações para o exterior, serviços e outros produtos além dos mencionados no inciso X, "a"</p>
+          <p class="ali">f) prever casos de manutenção de crédito, relativamente à remessa para outro Estado e exportação para o exterior, de serviços e de mercadorias;</p>
+          <p class="ali">g) regular a forma como, mediante deliberação dos Estados e do Distrito Federal, isenções, incentivos e benefícios fiscais serão concedidos e revogados.</p>
+          <p class="ali">h) definir os combustíveis e lubrificantes sobre os quais o imposto incidirá uma única vez, qualquer que seja a sua finalidade, hipótese em que não se aplicará o disposto no inciso X, b;</p>
+          <p class="ali">i) fixar a base de cálculo, de modo que o montante do imposto a integre, também na importação do exterior de bem, mercadoria ou serviço.</p>
+          <p class="par">§ 3º À exceção dos impostos de que tratam o inciso II do caput deste artigo e os arts. 153, I e II, e 156-A, nenhum outro imposto poderá incidir sobre operações relativas a energia elétrica e serviços de telecomunicações e, à exceção destes e do previsto no art. 153, VIII, nenhum outro imposto poderá incidir sobre operações relativas a derivados de petróleo, combustíveis e minerais do País.</p>
+          <p class="par">§ 4º Na hipótese do inciso XII, h, observar-se-á o seguinte:</p>
+          <p class="inc">I - nas operações com os lubrificantes e combustíveis derivados de petróleo, o imposto caberá ao Estado onde ocorrer o consumo;</p>
+          <p class="inc">II - nas operações interestaduais, entre contribuintes, com gás natural e seus derivados, e lubrificantes e combustíveis não incluídos no inciso I deste parágrafo, o imposto será repartido entre os Estados de origem e de destino, mantendo-se a mesma proporcionalidade que ocorre nas operações com as demais mercadorias;</p>
+          <p class="inc">III - nas operações interestaduais com gás natural e seus derivados, e lubrificantes e combustíveis não incluídos no inciso I deste parágrafo, destinadas a não contribuinte, o imposto caberá ao Estado de origem;</p>
+          <p class="inc">IV - as alíquotas do imposto serão definidas mediante deliberação dos Estados e Distrito Federal, nos termos do § 2º, XII, g, observando-se o seguinte:</p>
+          <p class="ali">a) serão uniformes em todo o território nacional, podendo ser diferenciadas por produto;</p>
+          <p class="ali">b) poderão ser específicas, por unidade de medida adotada, ou ad valorem, incidindo sobre o valor da operação ou sobre o preço que o produto ou seu similar alcançaria em uma venda em condições de livre concorrência;</p>
+          <p class="ali">c) poderão ser reduzidas e restabelecidas, não se lhes aplicando o disposto no art. 150, III, b.</p>
+          <p class="par">§ 5º As regras necessárias à aplicação do disposto no § 4º, inclusive as relativas à apuração e à destinação do imposto, serão estabelecidas mediante deliberação dos Estados e do Distrito Federal, nos termos do § 2º, XII, g.</p>
+          <p class="par">§ 6º O imposto previsto no inciso III:</p>
+          <p class="inc">I - terá alíquotas mínimas fixadas pelo Senado Federal;</p>
+          <p class="inc">II - poderá ter alíquotas diferenciadas em função do tipo, do valor, da utilização e do impacto ambiental;</p>
+          <p class="inc">III - incidirá sobre a propriedade de veículos automotores terrestres, aquáticos e aéreos, excetuados:</p>
+          <p class="ali">a) aeronaves agrícolas e de operador certificado para prestar serviços aéreos a terceiros;</p>
+          <p class="ali">b) embarcações de pessoa jurídica que detenha outorga para prestar serviços de transporte aquaviário ou de pessoa física ou jurídica que pratique pesca industrial, artesanal, científica ou de subsistência;</p>
+          <p class="ali">c) plataformas suscetíveis de se locomoverem na água por meios próprios, inclusive aquelas cuja finalidade principal seja a exploração de atividades econômicas em águas territoriais e na zona econômica exclusiva e embarcações que tenham essa mesma finalidade principal;</p>
+          <p class="ali">d) tratores e máquinas agrícolas. e) veículos terrestres de passageiros, caminhonetes e mistos com 20 (vinte) anos ou mais de fabricação, excetuados os micro-ônibus, ônibus, reboques e semirreboques.</p>
+        </div>
+      </details>
+      <h4 class="lei-sec" id="cf-sec-5">Seção V · Dos impostos dos Municípios <span>art. 156</span></h4>
+      <details class="lei" id="cf-art-156">
+        <summary><b>Art. 156</b> <span class="st">Impostos dos Municípios</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Compete aos Municípios instituir impostos sobre:</p>
+          <p class="inc">I - propriedade predial e territorial urbana;</p>
+          <p class="inc">II - transmissão "inter vivos", a qualquer título, por ato oneroso, de bens imóveis, por natureza ou acessão física, e de direitos reais sobre imóveis, exceto os de garantia, bem como cessão de direitos a sua aquisição;</p>
+          <p class="inc">III - serviços de qualquer natureza, não compreendidos no art. 155, II, definidos em lei complementar.</p>
+          <p class="par">§ 1º Sem prejuízo da progressividade no tempo a que se refere o art. 182, § 4º, inciso II, o imposto previsto no inciso I poderá:</p>
+          <p class="inc">I - ser progressivo em razão do valor do imóvel; e</p>
+          <p class="inc">II - ter alíquotas diferentes de acordo com a localização e o uso do imóvel.</p>
+          <p class="inc">III - ter sua base de cálculo atualizada pelo Poder Executivo, conforme critérios estabelecidos em lei municipal.</p>
+          <p class="par">§ 1º-A O imposto previsto no inciso I do caput deste artigo não incide sobre templos de qualquer culto, ainda que as entidades abrangidas pela imunidade de que trata a alínea "b" do inciso VI do caput do art. 150 desta Constituição sejam apenas locatárias do bem imóvel.</p>
+          <p class="par">§ 2º O imposto previsto no inciso II:</p>
+          <p class="inc">I - não incide sobre a transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital, nem sobre a transmissão de bens ou direitos decorrente de fusão, incorporação, cisão ou extinção de pessoa jurídica, salvo se, nesses casos, a atividade preponderante do adquirente for a compra e venda desses bens ou direitos, locação de bens imóveis ou arrendamento mercantil;</p>
+          <p class="inc">II - compete ao Município da situação do bem.</p>
+          <p class="par">§ 3º Em relação ao imposto previsto no inciso III do caput deste artigo, cabe à lei complementar:</p>
+          <p class="inc">I - fixar as suas alíquotas máximas e mínimas;</p>
+          <p class="inc">II - excluir da sua incidência exportações de serviços para o exterior.</p>
+          <p class="inc">III - regular a forma e as condições como isenções, incentivos e benefícios fiscais serão concedidos e revogados.</p>
+        </div>
+      </details>
+      <h4 class="lei-sec" id="cf-sec-5a">Seção V-A · Do imposto de competência compartilhada <span>arts. 156-A e 156-B</span></h4>
+      <details class="lei" id="cf-art-156-a">
+        <summary><b>Art. 156-A</b> <span class="st">Imposto sobre Bens e Serviços (IBS)</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Lei complementar instituirá imposto sobre bens e serviços de competência compartilhada entre Estados, Distrito Federal e Municípios.</p>
+          <p class="par">§ 1º O imposto previsto no caput será informado pelo princípio da neutralidade e atenderá ao seguinte:</p>
+          <p class="inc">I - incidirá sobre operações com bens materiais ou imateriais, inclusive direitos, ou com serviços;</p>
+          <p class="inc">II - incidirá também sobre a importação de bens materiais ou imateriais, inclusive direitos, ou de serviços realizada por pessoa física ou jurídica, ainda que não seja sujeito passivo habitual do imposto, qualquer que seja a sua finalidade;</p>
+          <p class="inc">III - não incidirá sobre as exportações, assegurados ao exportador a manutenção e o aproveitamento dos créditos relativos às operações nas quais seja adquirente de bem material ou imaterial, inclusive direitos, ou serviço, observado o disposto no § 5º, III;</p>
+          <p class="inc">IV - terá legislação única e uniforme em todo o território nacional, ressalvado o disposto no inciso V;</p>
+          <p class="inc">V - cada ente federativo fixará sua alíquota própria por lei específica;</p>
+          <p class="inc">VI - a alíquota fixada pelo ente federativo na forma do inciso V será a mesma para todas as operações com bens materiais ou imateriais, inclusive direitos, ou com serviços, ressalvadas as hipóteses previstas nesta Constituição;</p>
+          <p class="inc">VII - será cobrado pelo somatório das alíquotas do Estado e do Município de destino da operação;</p>
+          <p class="inc">VIII - será não cumulativo, compensando-se o imposto devido pelo contribuinte com o montante cobrado sobre todas as operações nas quais seja adquirente de bem material ou imaterial, inclusive direito, ou de serviço, excetuadas exclusivamente as consideradas de uso ou consumo pessoal especificadas em lei complementar e as hipóteses previstas nesta Constituição;</p>
+          <p class="inc">IX - não integrará sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, e 195, I, "b", IV e V, e da contribuição para o Programa de Integração Social de que trata o art. 239;</p>
+          <p class="inc">X - não será objeto de concessão de incentivos e benefícios financeiros ou fiscais relativos ao imposto ou de regimes específicos, diferenciados ou favorecidos de tributação, excetuadas as hipóteses previstas nesta Constituição;</p>
+          <p class="inc">XI - não incidirá nas prestações de serviço de comunicação nas modalidades de radiodifusão sonora e de sons e imagens de recepção livre e gratuita;</p>
+          <p class="inc">XII - resolução do Senado Federal fixará alíquota de referência do imposto para cada esfera federativa, nos termos de lei complementar, que será aplicada se outra não houver sido estabelecida pelo próprio ente federativo;</p>
+          <p class="inc">XIII - sempre que possível, terá seu valor informado, de forma específica, no respectivo documento fiscal.</p>
+          <p class="par">§ 2º Para fins do disposto no § 1º, V, o Distrito Federal exercerá as competências estadual e municipal na fixação de suas alíquotas.</p>
+          <p class="par">§ 3º Lei complementar poderá definir como sujeito passivo do imposto a pessoa que concorrer para a realização, a execução ou o pagamento da operação, ainda que residente ou domiciliada no exterior.</p>
+          <p class="par">§ 4º Para fins de distribuição do produto da arrecadação do imposto, o Comitê Gestor do Imposto sobre Bens e Serviços:</p>
+          <p class="inc">I - reterá montante equivalente ao saldo acumulado de créditos do imposto não compensados pelos contribuintes e não ressarcidos ao final de cada período de apuração e aos valores decorrentes do cumprimento do § 5º, VIII;</p>
+          <p class="inc">II - distribuirá o produto da arrecadação do imposto, deduzida a retenção de que trata o inciso I deste parágrafo, ao ente federativo de destino das operações que não tenham gerado creditamento.</p>
+          <p class="par">§ 5º Lei complementar disporá sobre:</p>
+          <p class="inc">I - as regras para a distribuição do produto da arrecadação do imposto, disciplinando, entre outros aspectos:</p>
+          <p class="ali">a) a sua forma de cálculo;</p>
+          <p class="ali">b) o tratamento em relação às operações em que o imposto não seja recolhido tempestivamente;</p>
+          <p class="ali">c) as regras de distribuição aplicáveis aos regimes favorecidos, específicos e diferenciados de tributação previstos nesta Constituição;</p>
+          <p class="inc">II - o regime de compensação, podendo estabelecer hipóteses em que o aproveitamento do crédito ficará condicionado à verificação do efetivo recolhimento do imposto incidente sobre a operação com bens materiais ou imateriais, inclusive direitos, ou com serviços, desde que:</p>
+          <p class="ali">a) o adquirente possa efetuar o recolhimento do imposto incidente nas suas aquisições de bens ou serviços; ou</p>
+          <p class="ali">b) o recolhimento do imposto ocorra na liquidação financeira da operação;</p>
+          <p class="inc">III - a forma e o prazo para ressarcimento de créditos acumulados pelo contribuinte;</p>
+          <p class="inc">IV - os critérios para a definição do destino da operação, que poderá ser, inclusive, o local da entrega, da disponibilização ou da localização do bem, o da prestação ou da disponibilização do serviço ou o do domicílio ou da localização do adquirente ou destinatário do bem ou serviço, admitidas diferenciações em razão das características da operação;</p>
+          <p class="inc">V - a forma de desoneração da aquisição de bens de capital pelos contribuintes, que poderá ser implementada por meio de:</p>
+          <p class="ali">a) crédito integral e imediato do imposto;</p>
+          <p class="ali">b) diferimento; ou</p>
+          <p class="ali">c) redução em 100% (cem por cento) das alíquotas do imposto;</p>
+          <p class="inc">VI - as hipóteses de diferimento e desoneração do imposto aplicáveis aos regimes aduaneiros especiais e às zonas de processamento de exportação;</p>
+          <p class="inc">VII - o processo administrativo fiscal do imposto;</p>
+          <p class="inc">VIII - as hipóteses de devolução do imposto a pessoas físicas, inclusive os limites e os beneficiários, com o objetivo de reduzir as desigualdades de renda;</p>
+          <p class="inc">IX - os critérios para as obrigações tributárias acessórias, visando à sua simplificação.</p>
+          <p class="par">§ 6º Lei complementar disporá sobre regimes específicos de tributação para:</p>
+          <p class="inc">I - combustíveis e lubrificantes sobre os quais o imposto incidirá uma única vez, qualquer que seja a sua finalidade, hipótese em que:</p>
+          <p class="ali">a) serão as alíquotas uniformes em todo o território nacional, específicas por unidade de medida e diferenciadas por produto, admitida a não aplicação do disposto no § 1º, V a VII;</p>
+          <p class="ali">b) será vedada a apropriação de créditos em relação às aquisições dos produtos de que trata este inciso destinados a distribuição, comercialização ou revenda;</p>
+          <p class="ali">c) será concedido crédito nas aquisições dos produtos de que trata este inciso por sujeito passivo do imposto, observado o disposto na alínea "b" e no § 1º, VIII;</p>
+          <p class="inc">II - serviços financeiros, operações com bens imóveis, planos de assistência à saúde e concursos de prognósticos, podendo prever:</p>
+          <p class="ali">a) alterações nas alíquotas, nas regras de creditamento e na base de cálculo, admitida, em relação aos adquirentes dos bens e serviços de que trata este inciso, a não aplicação do disposto no § 1º, VIII;</p>
+          <p class="ali">b) hipóteses em que o imposto incidirá sobre a receita ou o faturamento, com alíquota uniforme em todo o território nacional, admitida a não aplicação do disposto no § 1º, V a VII, e, em relação aos adquirentes dos bens e serviços de que trata este inciso, também do disposto no § 1º, VIII;</p>
+          <p class="inc">III - sociedades cooperativas, que será optativo, com vistas a assegurar sua competitividade, observados os princípios da livre concorrência e da isonomia tributária, definindo, inclusive:</p>
+          <p class="ali">a) as hipóteses em que o imposto não incidirá sobre as operações realizadas entre a sociedade cooperativa e seus associados, entre estes e aquela e pelas sociedades cooperativas entre si quando associadas para a consecução dos objetivos sociais;</p>
+          <p class="ali">b) o regime de aproveitamento do crédito das etapas anteriores;</p>
+          <p class="inc">IV - serviços de hotelaria, parques de diversão e parques temáticos, agências de viagens e de turismo, bares e restaurantes, atividade esportiva desenvolvida por Sociedade Anônima do Futebol e aviação regional, podendo prever hipóteses de alterações nas alíquotas, nas bases de cálculo e nas regras de creditamento, admitida a não aplicação do disposto no § 1º, V a VIII;</p>
+          <p class="inc">V - operações alcançadas por tratado ou convenção internacional, inclusive referentes a missões diplomáticas, repartições consulares, representações de organismos internacionais e respectivos funcionários acreditados;</p>
+          <p class="inc">VI - serviços de transporte coletivo de passageiros rodoviário intermunicipal e interestadual, ferroviário e hidroviário, podendo prever hipóteses de alterações nas alíquotas e nas regras de creditamento, admitida a não aplicação do disposto no § 1º, V a VIII.</p>
+          <p class="par">§ 7º A isenção e a imunidade:</p>
+          <p class="inc">I - não implicarão crédito para compensação com o montante devido nas operações seguintes;</p>
+          <p class="inc">II - acarretarão a anulação do crédito relativo às operações anteriores, salvo, na hipótese da imunidade, inclusive em relação ao inciso XI do § 1º, quando determinado em contrário em lei complementar.</p>
+          <p class="par">§ 8º Para fins do disposto neste artigo, a lei complementar de que trata o caput poderá estabelecer o conceito de operações com serviços, seu conteúdo e alcance, admitida essa definição para qualquer operação que não seja classificada como operação com bens materiais ou imateriais, inclusive direitos.</p>
+          <p class="par">§ 9º Qualquer alteração na legislação federal que reduza ou eleve a arrecadação do imposto:</p>
+          <p class="inc">I - deverá ser compensada pela elevação ou redução, pelo Senado Federal, das alíquotas de referência de que trata o § 1º, XII, de modo a preservar a arrecadação das esferas federativas, nos termos de lei complementar;</p>
+          <p class="inc">II - somente entrará em vigor com o início da produção de efeitos do ajuste das alíquotas de referência de que trata o inciso I deste parágrafo.</p>
+          <p class="par">§ 10. Os Estados, o Distrito Federal e os Municípios poderão optar por vincular suas alíquotas à alíquota de referência de que trata o § 1º, XII.</p>
+          <p class="par">§ 11. Projeto de lei complementar em tramitação no Congresso Nacional que reduza ou aumente a arrecadação do imposto somente será apreciado se acompanhado de estimativa de impacto no valor das alíquotas de referência de que trata o § 1º, XII.</p>
+          <p class="par">§ 12. A devolução de que trata o § 5º, VIII, não será considerada nas bases de cálculo de que tratam os arts. 29-A, 198, § 2º, 204, parágrafo único, 212, 212-A, II, e 216, § 6º, não se aplicando a ela, ainda, o disposto no art. 158, IV, "b".</p>
+          <p class="par">§ 13. A devolução de que trata o § 5º, VIII, será obrigatória nas operações de fornecimento de energia elétrica e de gás liquefeito de petróleo ao consumidor de baixa renda, podendo a lei complementar determinar que seja calculada e concedida no momento da cobrança da operação.</p>
+        </div>
+      </details>
+      <details class="lei" id="cf-art-156-b">
+        <summary><b>Art. 156-B</b> <span class="st">Comitê Gestor do IBS</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Os Estados, o Distrito Federal e os Municípios exercerão de forma integrada, exclusivamente por meio do Comitê Gestor do Imposto sobre Bens e Serviços, nos termos e limites estabelecidos nesta Constituição e em lei complementar, as seguintes competências administrativas relativas ao imposto de que trata o art. 156-A:</p>
+          <p class="inc">I - editar regulamento único e uniformizar a interpretação e a aplicação da legislação do imposto;</p>
+          <p class="inc">II - arrecadar o imposto, efetuar as compensações e distribuir o produto da arrecadação entre Estados, Distrito Federal e Municípios;</p>
+          <p class="inc">III - decidir o contencioso administrativo.</p>
+          <p class="par">§ 1º O Comitê Gestor do Imposto sobre Bens e Serviços, entidade pública sob regime especial, terá independência técnica, administrativa, orçamentária e financeira.</p>
+          <p class="par">§ 2º Na forma da lei complementar:</p>
+          <p class="inc">I - os Estados, o Distrito Federal e os Municípios serão representados, de forma paritária, na instância máxima de deliberação do Comitê Gestor do Imposto sobre Bens e Serviços;</p>
+          <p class="inc">II - será assegurada a alternância na presidência do Comitê Gestor entre o conjunto dos Estados e o Distrito Federal e o conjunto dos Municípios e o Distrito Federal;</p>
+          <p class="inc">III - o Comitê Gestor será financiado por percentual do produto da arrecadação do imposto destinado a cada ente federativo;</p>
+          <p class="inc">IV - o controle externo do Comitê Gestor será exercido pelos Estados, pelo Distrito Federal e pelos Municípios;</p>
+          <p class="inc">V - a fiscalização, o lançamento, a cobrança, a representação administrativa e a representação judicial relativos ao imposto serão realizados, no âmbito de suas respectivas competências, pelas administrações tributárias e procuradorias dos Estados, do Distrito Federal e dos Municípios, que poderão definir hipóteses de delegação ou de compartilhamento de competências, cabendo ao Comitê Gestor a coordenação dessas atividades administrativas com vistas à integração entre os entes federativos;</p>
+          <p class="inc">VI - as competências exclusivas das carreiras da administração tributária e das procuradorias dos Estados, do Distrito Federal e dos Municípios serão exercidas, no Comitê Gestor e na representação deste, por servidores das referidas carreiras;</p>
+          <p class="inc">VII - serão estabelecidas a estrutura e a gestão do Comitê Gestor, cabendo ao regimento interno dispor sobre sua organização e funcionamento.</p>
+          <p class="par">§ 3º A participação dos entes federativos na instância máxima de deliberação do Comitê Gestor do Imposto sobre Bens e Serviços observará a seguinte composição:</p>
+          <p class="inc">I - 27 (vinte e sete) membros, representando cada Estado e o Distrito Federal;</p>
+          <p class="inc">II - 27 (vinte e sete) membros, representando o conjunto dos Municípios e do Distrito Federal, que serão eleitos nos seguintes termos:</p>
+          <p class="ali">a) 14 (quatorze) representantes, com base nos votos de cada Município, com valor igual para todos; e</p>
+          <p class="ali">b) 13 (treze) representantes, com base nos votos de cada Município ponderados pelas respectivas populações.</p>
+          <p class="par">§ 4º As deliberações no âmbito do Comitê Gestor do Imposto sobre Bens e Serviços serão consideradas aprovadas se obtiverem, cumulativamente, os votos:</p>
+          <p class="inc">I - em relação ao conjunto dos Estados e do Distrito Federal:</p>
+          <p class="ali">a) da maioria absoluta de seus representantes; e</p>
+          <p class="ali">b) de representantes dos Estados e do Distrito Federal que correspondam a mais de 50% (cinquenta por cento) da população do País; e</p>
+          <p class="inc">II - em relação ao conjunto dos Municípios e do Distrito Federal, da maioria absoluta de seus representantes.</p>
+          <p class="par">§ 5º O Presidente do Comitê Gestor do Imposto sobre Bens e Serviços deverá ter notórios conhecimentos de administração tributária.</p>
+          <p class="par">§ 6º O Comitê Gestor do Imposto sobre Bens e Serviços, a administração tributária da União e a Procuradoria-Geral da Fazenda Nacional compartilharão informações fiscais relacionadas aos tributos previstos nos arts. 156-A e 195, V, e atuarão com vistas a harmonizar normas, interpretações, obrigações acessórias e procedimentos a eles relativos.</p>
+          <p class="par">§ 7º O Comitê Gestor do Imposto sobre Bens e Serviços e a administração tributária da União poderão implementar soluções integradas para a administração e cobrança dos tributos previstos nos arts. 156-A e 195, V.</p>
+          <p class="par">§ 8º Lei complementar poderá prever a integração do contencioso administrativo relativo aos tributos previstos nos arts. 156-A e 195, V.</p>
+        </div>
+      </details>
+      <h4 class="lei-sec" id="cf-sec-6">Seção VI · Da repartição das receitas tributárias <span>arts. 157 a 162</span></h4>
+      <details class="lei" id="cf-art-157">
+        <summary><b>Art. 157</b> <span class="st">Receitas dos Estados e do Distrito Federal</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Pertencem aos Estados e ao Distrito Federal:</p>
+          <p class="inc">I - o produto da arrecadação do imposto da União sobre renda e proventos de qualquer natureza, incidente na fonte, sobre rendimentos pagos, a qualquer título, por eles, suas autarquias e pelas fundações que instituírem e mantiverem;</p>
+          <p class="inc">II - vinte por cento do produto da arrecadação do imposto que a União instituir no exercício da competência que lhe é atribuída pelo art. 154, I.</p>
+        </div>
+      </details>
+      <details class="lei" id="cf-art-158">
+        <summary><b>Art. 158</b> <span class="st">Receitas dos Municípios</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Pertencem aos Municípios:</p>
+          <p class="inc">I - o produto da arrecadação do imposto da União sobre renda e proventos de qualquer natureza, incidente na fonte, sobre rendimentos pagos, a qualquer título, por eles, suas autarquias e pelas fundações que instituírem e mantiverem;</p>
+          <p class="inc">II - cinqüenta por cento do produto da arrecadação do imposto da União sobre a propriedade territorial rural, relativamente aos imóveis neles situados, cabendo a totalidade na hipótese da opção a que se refere o art. 153, § 4º, III;</p>
+          <p class="inc">III - 50% (cinquenta por cento) do produto da arrecadação do imposto do Estado sobre a propriedade de veículos automotores licenciados em seus territórios e, em relação a veículos aquáticos e aéreos, cujos proprietários sejam domiciliados em seus territórios;</p>
+          <p class="inc">IV - 25% (vinte e cinco por cento):</p>
+          <p class="ali">a) do produto da arrecadação do imposto do Estado sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação;</p>
+          <p class="ali">b) do produto da arrecadação do imposto previsto no art. 156-A distribuída aos Estados.</p>
+          <p class="par">§ 1º As parcelas de receita pertencentes aos Municípios mencionadas no inciso IV, "a", serão creditadas conforme os seguintes critérios:</p>
+          <p class="inc">I - 65% (sessenta e cinco por cento), no mínimo, na proporção do valor adicionado nas operações relativas à circulação de mercadorias e nas prestações de serviços, realizadas em seus territórios;</p>
+          <p class="inc">II - até 35% (trinta e cinco por cento), de acordo com o que dispuser lei estadual, observada, obrigatoriamente, a distribuição de, no mínimo, 10 (dez) pontos percentuais com base em indicadores de melhoria nos resultados de aprendizagem e de aumento da equidade, considerado o nível socioeconômico dos educandos.</p>
+          <p class="par">§ 2º As parcelas de receita pertencentes aos Municípios mencionadas no inciso IV, "b", serão creditadas conforme os seguintes critérios:</p>
+          <p class="inc">I - 80% (oitenta por cento) na proporção da população;</p>
+          <p class="inc">II - 10% (dez por cento) com base em indicadores de melhoria nos resultados de aprendizagem e de aumento da equidade, considerado o nível socioeconômico dos educandos, de acordo com o que dispuser lei estadual;</p>
+          <p class="inc">III - 5% (cinco por cento) com base em indicadores de preservação ambiental, de acordo com o que dispuser lei estadual;</p>
+          <p class="inc">IV - 5% (cinco por cento) em montantes iguais para todos os Municípios do Estado.</p>
+        </div>
+      </details>
+      <details class="lei" id="cf-art-159">
+        <summary><b>Art. 159</b> <span class="st">Entregas da União e fundos de participação</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">A União entregará:</p>
+          <p class="inc">I - do produto da arrecadação dos impostos sobre renda e proventos de qualquer natureza e sobre produtos industrializados e do imposto previsto no art. 153, VIII, 50% (cinquenta por cento), da seguinte forma:</p>
+          <p class="ali">a) vinte e um inteiros e cinco décimos por cento ao Fundo de Participação dos Estados e do Distrito Federal;</p>
+          <p class="ali">b) vinte e dois inteiros e cinco décimos por cento ao Fundo de Participação dos Municípios;</p>
+          <p class="ali">c) três por cento, para aplicação em programas de financiamento ao setor produtivo das Regiões Norte, Nordeste e Centro-Oeste, através de suas instituições financeiras de caráter regional, de acordo com os planos regionais de desenvolvimento, ficando assegurada ao semi-árido do Nordeste a metade dos recursos destinados à Região, na forma que a lei estabelecer;</p>
+          <p class="ali">d) um por cento ao Fundo de Participação dos Municípios, que será entregue no primeiro decêndio do mês de dezembro de cada ano;</p>
+          <p class="ali">e) 1% (um por cento) ao Fundo de Participação dos Municípios, que será entregue no primeiro decêndio do mês de julho de cada ano;</p>
+          <p class="ali">f) 1% (um por cento) ao Fundo de Participação dos Municípios, que será entregue no primeiro decêndio do mês de setembro de cada ano;</p>
+          <p class="inc">II - do produto da arrecadação do imposto sobre produtos industrializados e do imposto previsto no art. 153, VIII, 10% (dez por cento) aos Estados e ao Distrito Federal, proporcionalmente ao valor das respectivas exportações de produtos industrializados;</p>
+          <p class="inc">III - do produto da arrecadação da contribuição de intervenção no domínio econômico prevista no art. 177, § 4º, 29% (vinte e nove por cento) para os Estados e o Distrito Federal, distribuídos na forma da lei, observadas as destinações a que se referem as alíneas "c" e "d" do inciso II do referido parágrafo.</p>
+          <p class="par">§ 1º Para efeito de cálculo da entrega a ser efetuada de acordo com o previsto no inciso I, excluir-se-á a parcela da arrecadação do imposto de renda e proventos de qualquer natureza pertencente aos Estados, ao Distrito Federal e aos Municípios, nos termos do disposto nos arts. 157, I, e 158, I.</p>
+          <p class="par">§ 2º A nenhuma unidade federada poderá ser destinada parcela superior a vinte por cento do montante a que se refere o inciso II, devendo o eventual excedente ser distribuído entre os demais participantes, mantido, em relação a esses, o critério de partilha nele estabelecido.</p>
+          <p class="par">§ 3º Os Estados entregarão aos respectivos Municípios 25% (vinte e cinco por cento) dos recursos que receberem nos termos do inciso II do caput deste artigo, observados os critérios estabelecidos no art. 158, § 1º, para a parcela relativa ao imposto sobre produtos industrializados, e no art. 158, § 2º, para a parcela relativa ao imposto previsto no art. 153, VIII.</p>
+          <p class="par">§ 4º Do montante de recursos de que trata o inciso III que cabe a cada Estado, vinte e cinco por cento serão destinados aos seus Municípios, na forma da lei a que se refere o mencionado inciso.</p>
+        </div>
+      </details>
+      <details class="lei" id="cf-art-159-a">
+        <summary><b>Art. 159-A</b> <span class="st">Fundo Nacional de Desenvolvimento Regional</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Fica instituído o Fundo Nacional de Desenvolvimento Regional, com o objetivo de reduzir as desigualdades regionais e sociais, nos termos do art. 3º, III, mediante a entrega de recursos da União aos Estados e ao Distrito Federal para:</p>
+          <p class="inc">I - realização de estudos, projetos e obras de infraestrutura;</p>
+          <p class="inc">II - fomento a atividades produtivas com elevado potencial de geração de emprego e renda, incluindo a concessão de subvenções econômicas e financeiras; e</p>
+          <p class="inc">III - promoção de ações com vistas ao desenvolvimento científico e tecnológico e à inovação.</p>
+          <p class="par">§ 1º É vedada a retenção ou qualquer restrição ao recebimento dos recursos de que trata o caput.</p>
+          <p class="par">§ 2º Na aplicação dos recursos de que trata o caput, os Estados e o Distrito Federal priorizarão projetos que prevejam ações de sustentabilidade ambiental e redução das emissões de carbono.</p>
+          <p class="par">§ 3º Observado o disposto neste artigo, caberá aos Estados e ao Distrito Federal a decisão quanto à aplicação dos recursos de que trata o caput.</p>
+          <p class="par">§ 4º Os recursos de que trata o caput serão entregues aos Estados e ao Distrito Federal de acordo com coeficientes individuais de participação, calculados com base nos seguintes indicadores e com os seguintes pesos:</p>
+          <p class="inc">I - população do Estado ou do Distrito Federal, com peso de 30% (trinta por cento);</p>
+          <p class="inc">II - coeficiente individual de participação do Estado ou do Distrito Federal nos recursos de que trata o art. 159, I, "a", da Constituição Federal, com peso de 70% (setenta por cento).</p>
+          <p class="par">§ 5º O Tribunal de Contas da União será o órgão responsável por regulamentar e calcular os coeficientes individuais de participação de que trata o § 4º.</p>
+        </div>
+      </details>
+      <details class="lei" id="cf-art-160">
+        <summary><b>Art. 160</b> <span class="st">Vedação à retenção de recursos</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">É vedada a retenção ou qualquer restrição à entrega e ao emprego dos recursos atribuídos, nesta seção, aos Estados, ao Distrito Federal e aos Municípios, neles compreendidos adicionais e acréscimos relativos a impostos.</p>
+          <p class="par">§ 1º A vedação prevista neste artigo não impede a União e os Estados de condicionarem a entrega de recursos:</p>
+          <p class="inc">I - ao pagamento de seus créditos, inclusive de suas autarquias;</p>
+          <p class="inc">II - ao cumprimento do disposto no art. 198, § 2º, incisos II e III.</p>
+          <p class="par">§ 2º Os contratos, os acordos, os ajustes, os convênios, os parcelamentos ou as renegociações de débitos de qualquer espécie, inclusive tributários, firmados pela União com os entes federativos conterão cláusulas para autorizar a dedução dos valores devidos dos montantes a serem repassados relacionados às respectivas cotas nos Fundos de Participação ou aos precatórios federais.</p>
+        </div>
+      </details>
+      <details class="lei" id="cf-art-161">
+        <summary><b>Art. 161</b> <span class="st">Lei complementar sobre valor adicionado e entrega de recursos</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Cabe à lei complementar:</p>
+          <p class="inc">I - definir valor adicionado para fins do disposto no art. 158, § 1º, I;</p>
+          <p class="inc">II - estabelecer normas sobre a entrega dos recursos de que trata o art. 159, especialmente sobre os critérios de rateio dos fundos previstos em seu inciso I, objetivando promover o equilíbrio sócio-econômico entre Estados e entre Municípios;</p>
+          <p class="inc">III - dispor sobre o acompanhamento, pelos beneficiários, do cálculo das quotas e da liberação das participações previstas nos arts. 157, 158 e 159.</p>
+          <p class="par">Parágrafo único. O Tribunal de Contas da União efetuará o cálculo das quotas referentes aos fundos de participação a que alude o inciso II.</p>
+        </div>
+      </details>
+      <details class="lei" id="cf-art-162">
+        <summary><b>Art. 162</b> <span class="st">Divulgação dos montantes arrecadados</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">A União, os Estados, o Distrito Federal e os Municípios divulgarão, até o último dia do mês subseqüente ao da arrecadação, os montantes de cada um dos tributos arrecadados, os recursos recebidos, os valores de origem tributária entregues e a entregar e a expressão numérica dos critérios de rateio.</p>
+          <p class="par">Parágrafo único. Os dados divulgados pela União serão discriminados por Estado e por Município; os dos Estados, por Município.</p>
+        </div>
+      </details>
+      <h4 class="lei-sec" id="cf-outros">Outros artigos constitucionais deste material</h4>
+      <details class="lei" id="cf-art-177">
+        <summary><b>Art. 177</b> <span class="st">Monopólio da União e CIDE-combustíveis</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Constituem monopólio da União:</p>
+          <p class="inc">I - a pesquisa e a lavra das jazidas de petróleo e gás natural e outros hidrocarbonetos fluidos;</p>
+          <p class="inc">II - a refinação do petróleo nacional ou estrangeiro;</p>
+          <p class="inc">III - a importação e exportação dos produtos e derivados básicos resultantes das atividades previstas nos incisos anteriores;</p>
+          <p class="inc">IV - o transporte marítimo do petróleo bruto de origem nacional ou de derivados básicos de petróleo produzidos no País, bem assim o transporte, por meio de conduto, de petróleo bruto, seus derivados e gás natural de qualquer origem;</p>
+          <p class="inc">V - a pesquisa, a lavra, o enriquecimento, o reprocessamento, a industrialização e o comércio de minérios e minerais nucleares e seus derivados, com exceção dos radioisótopos cuja produção, comercialização e utilização poderão ser autorizadas sob regime de permissão, conforme as alíneas b e c do inciso XXIII do caput do art. 21 desta Constituição Federal.</p>
+          <p class="par">§ 1º A União poderá contratar com empresas estatais ou privadas a realização das atividades previstas nos incisos I a IV deste artigo observadas as condições estabelecidas em lei.</p>
+          <p class="par">§ 2º A lei a que se refere o § 1º disporá sobre:</p>
+          <p class="inc">I - a garantia do fornecimento dos derivados de petróleo em todo o território nacional;</p>
+          <p class="inc">II - as condições de contratação;</p>
+          <p class="inc">III - a estrutura e atribuições do órgão regulador do monopólio da União;</p>
+          <p class="par">§ 3º A lei disporá sobre o transporte e a utilização de materiais radioativos no território nacional.</p>
+          <p class="par">§ 4º A lei que instituir contribuição de intervenção no domínio econômico relativa às atividades de importação ou comercialização de petróleo e seus derivados, gás natural e seus derivados e álcool combustível deverá atender aos seguintes requisitos:</p>
+          <p class="inc">I - a alíquota da contribuição poderá ser:</p>
+          <p class="ali">a) diferenciada por produto ou uso;</p>
+          <p class="ali">b) reduzida e restabelecida por ato do Poder Executivo, não se lhe aplicando o disposto no art. 150, III, b;</p>
+          <p class="inc">II - os recursos arrecadados serão destinados:</p>
+          <p class="ali">a) ao pagamento de subsídios a preços ou transporte de álcool combustível, gás natural e seus derivados e derivados de petróleo;</p>
+          <p class="ali">b) ao financiamento de projetos ambientais relacionados com a indústria do petróleo e do gás;</p>
+          <p class="ali">c) ao financiamento de programas de infra-estrutura de transportes.</p>
+          <p class="ali">d) ao pagamento de subsídios a tarifas de transporte público coletivo de passageiros.</p>
+        </div>
+      </details>
+      <details class="lei" id="cf-art-195">
+        <summary><b>Art. 195</b> <span class="st">Financiamento da seguridade social</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">A seguridade social será financiada por toda a sociedade, de forma direta e indireta, nos termos da lei, mediante recursos provenientes dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, e das seguintes contribuições sociais:</p>
+          <p class="inc">I - do empregador, da empresa e da entidade a ela equiparada na forma da lei, incidentes sobre:</p>
+          <p class="ali">a) a folha de salários e demais rendimentos do trabalho pagos ou creditados, a qualquer título, à pessoa física que lhe preste serviço, mesmo sem vínculo empregatício;</p>
+          <p class="ali">b) a receita ou o faturamento;</p>
+          <p class="ali">c) o lucro;</p>
+          <p class="inc">II - do trabalhador e dos demais segurados da previdência social, podendo ser adotadas alíquotas progressivas de acordo com o valor do salário de contribuição, não incidindo contribuição sobre aposentadoria e pensão concedidas pelo Regime Geral de Previdência Social;</p>
+          <p class="inc">III - sobre a receita de concursos de prognósticos.</p>
+          <p class="inc">IV - do importador de bens ou serviços do exterior, ou de quem a lei a ele equiparar.</p>
+          <p class="inc">V - sobre bens e serviços, nos termos de lei complementar.</p>
+          <p class="par">§ 1º As receitas dos Estados, do Distrito Federal e dos Municípios destinadas à seguridade social constarão dos respectivos orçamentos, não integrando o orçamento da União.</p>
+          <p class="par">§ 2º A proposta de orçamento da seguridade social será elaborada de forma integrada pelos órgãos responsáveis pela saúde, previdência social e assistência social, tendo em vista as metas e prioridades estabelecidas na lei de diretrizes orçamentárias, assegurada a cada área a gestão de seus recursos.</p>
+          <p class="par">§ 3º A pessoa jurídica em débito com o sistema da seguridade social, como estabelecido em lei, não poderá contratar com o Poder Público nem dele receber benefícios ou incentivos fiscais ou creditícios.</p>
+          <p class="par">§ 4º A lei poderá instituir outras fontes destinadas a garantir a manutenção ou expansão da seguridade social, obedecido o disposto no art. 154, I.</p>
+          <p class="par">§ 5º Nenhum benefício ou serviço da seguridade social poderá ser criado, majorado ou estendido sem a correspondente fonte de custeio total.</p>
+          <p class="par">§ 6º As contribuições sociais de que trata este artigo só poderão ser exigidas após decorridos noventa dias da data da publicação da lei que as houver instituído ou modificado, não se lhes aplicando o disposto no art. 150, III, "b".</p>
+          <p class="par">§ 7º São isentas de contribuição para a seguridade social as entidades beneficentes de assistência social que atendam às exigências estabelecidas em lei.</p>
+          <p class="par">§ 8º O produtor, o parceiro, o meeiro e o arrendatário rurais e o pescador artesanal, bem como os respectivos cônjuges, que exerçam suas atividades em regime de economia familiar, sem empregados permanentes, contribuirão para a seguridade social mediante a aplicação de uma alíquota sobre o resultado da comercialização da produção e farão jus aos benefícios nos termos da lei.</p>
+          <p class="par">§ 9º As contribuições sociais previstas no inciso I do caput deste artigo poderão ter alíquotas diferenciadas em razão da atividade econômica, da utilização intensiva de mão de obra, do porte da empresa ou da condição estrutural do mercado de trabalho, sendo também autorizada a adoção de bases de cálculo diferenciadas apenas no caso das alíneas "b" e "c" do inciso I do caput.</p>
+          <p class="par">§ 10. A lei definirá os critérios de transferência de recursos para o sistema único de saúde e ações de assistência social da União para os Estados, o Distrito Federal e os Municípios, e dos Estados para os Municípios, observada a respectiva contrapartida de recursos.</p>
+          <p class="par">§ 11. São vedados a moratória e o parcelamento em prazo superior a 60 (sessenta) meses e, na forma de lei complementar, a remissão e a anistia das contribuições sociais de que tratam a alínea "a" do inciso I e o inciso II do caput.</p>
+          <p class="par">§ 12. A lei definirá os setores de atividade econômica para os quais as contribuições incidentes na forma dos incisos I, b; e IV do caput, serão não-cumulativas.</p>
+          <p class="par">§ 14. O segurado somente terá reconhecida como tempo de contribuição ao Regime Geral de Previdência Social a competência cuja contribuição seja igual ou superior à contribuição mínima mensal exigida para sua categoria, assegurado o agrupamento de contribuições.</p>
+          <p class="par">§ 15. A contribuição prevista no inciso V do caput poderá ter sua alíquota fixada em lei ordinária.</p>
+          <p class="par">§ 16. Aplica-se à contribuição prevista no inciso V do caput o disposto no art. 156-A, § 1º, I a VI, VIII, X a XIII, § 3º, § 5º, II a VI e IX, e §§ 6º a 11 e 13.</p>
+          <p class="par">§ 19. A devolução de que trata o § 18 não será computada na receita corrente líquida da União para os fins do disposto nos arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º. § 20. Fica autorizada a dedução de rendas e despesas específicas para fins de cômputo de renda mínima elegível para a concessão do benefício de que trata o inciso V do caput do art. 203 desta Constituição, exclusivamente na forma da lei.</p>
+          <p class="par">§ 21. A concessão de benefícios assistenciais e previdenciários observará a data do requerimento administrativo para fins do início da percepção financeira.</p>
+          <p class="par">§ 22. As avaliações periciais, médicas ou biopsicossociais realizadas em juízo adotarão os mesmos instrumentos, parâmetros técnicos e critérios de quesitação exigidos para a via administrativa em âmbito nacional, na forma da lei.</p>
+          <p class="par">§ 23. A decisão judicial que afastar as conclusões de laudo ou parecer técnico da administração pública deverá ser fundamentada de forma expressa e específica, com a indicação pormenorizada das razões técnicas ou científicas que justifiquem a divergência.</p>
+          <p class="par">§ 24. No âmbito judicial, a apresentação de documento ou fato determinante para a decisão sobre o deferimento de benefício e não submetido à análise administrativa ensejará suspensão processual imediata para reanálise administrativa, em até 60 (sessenta) dias.</p>
+          <p class="par">§ 25. A expedição de requisições de pequeno valor ou precatórios observará o disposto nos §§ 20 a 24 deste artigo.</p>
+        </div>
+      </details>
+    </div>
+    <p class="small"><a href="#leis-guia">↑ Voltar ao guia de consulta</a> · <a href="#leis">↑ Início das leis</a></p>
+  </article>
+
+  <!-- CTN -->
+  <article class="card" id="ctn">
+    <span class="tag gold">Código Tributário Nacional</span>
+    <h3>CTN · Lei nº 5.172/1966</h3>
+    <p class="small">Arts. 1º a 8º (Sistema Tributário Nacional, tributo e competência tributária) e arts. 96 a 112 (legislação tributária, vigência, aplicação, interpretação e integração). O texto do Planalto mantém a grafia da época.</p>
+    <div class="lei-btns"><button type="button" data-leis="ctn-artigos" data-acao="abrir">Abrir os 25 artigos</button><button type="button" data-leis="ctn-artigos" data-acao="fechar">Fechar todos</button></div>
+    <div id="ctn-artigos">
+<h4 class="lei-sec" id="ctn-geral">Sistema Tributário Nacional, tributo e competência <span>arts. 1º a 8º</span></h4>
+      <details class="lei" id="ctn-art-1">
+        <summary><b>Art. 1</b> <span class="st">Regulação do sistema tributário nacional</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Esta Lei regula, com fundamento na Emenda Constitucional n. 18, de 1º de dezembro de 1965, o sistema tributário nacional e estabelece, com fundamento no art. 5º, inciso XV, alínea b, da Constituição Federal as normas gerais de direito tributário aplicáveis à União, aos Estados, ao Distrito Federal e aos Municípios, sem prejuízo da respectiva legislação complementar, supletiva ou regulamentar.</p>
+        </div>
+      </details>
+      <details class="lei" id="ctn-art-2">
+        <summary><b>Art. 2</b> <span class="st">Normas que regem o sistema tributário nacional</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">O sistema tributário nacional é regido pelo disposto na Emenda Constitucional n. 18, de 1º de dezembro de 1965, em leis complementares, em resoluções do Senado Federal e, nos limites das respectivas competências, em leis federais, nas Constituições e em leis estaduais, e em leis municipais.</p>
+        </div>
+      </details>
+      <details class="lei" id="ctn-art-3">
+        <summary><b>Art. 3</b> <span class="st">Conceito de tributo</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Tributo é toda prestação pecuniária compulsória, em moeda ou cujo valor nela se possa exprimir, que não constitua sanção de ato ilícito, instituída em lei e cobrada mediante atividade administrativa plenamente vinculada.</p>
+        </div>
+      </details>
+      <details class="lei" id="ctn-art-4">
+        <summary><b>Art. 4</b> <span class="st">Natureza jurídica do tributo</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">A natureza jurídica específica do tributo é determinada pelo fato gerador da respectiva obrigação, sendo irrelevantes para qualificá-la:</p>
+          <p class="inc">I - a denominação e demais características formais adotadas pela lei;</p>
+          <p class="inc">II - a destinação legal do produto da sua arrecadação.</p>
+        </div>
+      </details>
+      <details class="lei" id="ctn-art-5">
+        <summary><b>Art. 5</b> <span class="st">Espécies tributárias</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Os tributos são impostos, taxas e contribuições de melhoria.</p>
+        </div>
+      </details>
+      <details class="lei" id="ctn-art-6">
+        <summary><b>Art. 6</b> <span class="st">Atribuição de competência tributária</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">A atribuição constitucional de competência tributária compreende a competência legislativa plena, ressalvadas as limitações contidas na Constituição Federal, nas Constituições dos Estados e nas Leis Orgânicas do Distrito Federal e dos Municípios, e observado o disposto nesta Lei.</p>
+          <p class="par">Parágrafo único. Os tributos cuja receita seja distribuída, no todo ou em parte, a outras pessoas jurídicas de direito público pertencerá à competência legislativa daquela a que tenham sido atribuídos.</p>
+        </div>
+      </details>
+      <details class="lei" id="ctn-art-7">
+        <summary><b>Art. 7</b> <span class="st">Indelegabilidade da competência tributária</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">A competência tributária é indelegável, salvo atribuição das funções de arrecadar ou fiscalizar tributos, ou de executar leis, serviços, atos ou decisões administrativas em matéria tributária, conferida por uma pessoa jurídica de direito público a outra, nos termos do § 3º do art. 18 da Constituição.</p>
+          <p class="par">§ 1º A atribuição compreende as garantias e os privilégios processuais que competem à pessoa jurídica de direito público que a conferir.</p>
+          <p class="par">§ 2º A atribuição pode ser revogada, a qualquer tempo, por ato unilateral da pessoa jurídica de direito público que a tenha conferido.</p>
+          <p class="par">§ 3º Não constitui delegação de competência o cometimento, a pessoas de direito privado, do encargo ou da função de arrecadar tributos.</p>
+        </div>
+      </details>
+      <details class="lei" id="ctn-art-8">
+        <summary><b>Art. 8</b> <span class="st">Não exercício da competência tributária</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">O não-exercício da competência tributária não a defere a pessoa jurídica de direito público diversa daquela a que a Constituição a tenha atribuído.</p>
+        </div>
+      </details>
+      <h4 class="lei-sec" id="ctn-legislacao">Legislação tributária: vigência, aplicação, interpretação e integração <span>arts. 96 a 112</span></h4>
+      <details class="lei" id="ctn-art-96">
+        <summary><b>Art. 96</b> <span class="st">Legislação tributária: conceito</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">A expressão "legislação tributária" compreende as leis, os tratados e as convenções internacionais, os decretos e as normas complementares que versem, no todo ou em parte, sôbre tributos e relações jurídicas a eles pertinentes.</p>
+        </div>
+      </details>
+      <details class="lei" id="ctn-art-97">
+        <summary><b>Art. 97</b> <span class="st">Reserva legal em matéria tributária</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Sòmente a lei pode estabelecer:</p>
+          <p class="inc">I - a instituição de tributos, ou a sua extinção;</p>
+          <p class="inc">II - a majoração de tributos, ou sua redução, ressalvado o disposto nos arts. 21, 26, 39, 57 e 65;</p>
+          <p class="inc">III - a definição do fato gerador da obrigação tributária principal, ressalvado o disposto no inciso I do § 3º do art. 52, e do seu sujeito passivo;</p>
+          <p class="inc">IV - a fixação de alíquota do tributo e da sua base de cálculo, ressalvado o disposto nos arts. 21, 26, 39, 57 e 65;</p>
+          <p class="inc">V - a cominação de penalidades para as ações ou omissões contrárias a seus dispositivos, ou para outras infrações nela definidas;</p>
+          <p class="inc">VI - as hipóteses de exclusão, suspensão e extinção de créditos tributários, ou de dispensa ou redução de penalidades.</p>
+          <p class="par">§ 1º Equipara-se à majoração do tributo a modificação da sua base de cálculo, que importe em torná-lo mais oneroso.</p>
+          <p class="par">§ 2º Não constitui majoração de tributo, para os fins do disposto no inciso II dêste artigo, a atualização do valor monetário da respectiva base de cálculo.</p>
+        </div>
+      </details>
+      <details class="lei" id="ctn-art-98">
+        <summary><b>Art. 98</b> <span class="st">Tratados e convenções internacionais</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Os tratados e as convenções internacionais revogam ou modificam a legislação tributária interna, e serão observados pela que lhes sobrevenha.</p>
+        </div>
+      </details>
+      <details class="lei" id="ctn-art-99">
+        <summary><b>Art. 99</b> <span class="st">Conteúdo e alcance dos decretos</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">O conteúdo e o alcance dos decretos restringem-se aos das leis em função das quais sejam expedidos, determinados com observância das regras de interpretação estabelecidas nesta Lei.</p>
+        </div>
+      </details>
+      <details class="lei" id="ctn-art-100">
+        <summary><b>Art. 100</b> <span class="st">Normas complementares</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">São normas complementares das leis, dos tratados e das convenções internacionais e dos decretos:</p>
+          <p class="inc">I - os atos normativos expedidos pelas autoridades administrativas;</p>
+          <p class="inc">II - as decisões dos órgãos singulares ou coletivos de jurisdição administrativa, a que a lei atribua eficácia normativa;</p>
+          <p class="inc">III - as práticas reiteradamente observadas pelas autoridades administrativas;</p>
+          <p class="inc">IV - os convênios que entre si celebrem a União, os Estados, o Distrito Federal e os Municípios.</p>
+          <p class="par">Parágrafo único. A observância das normas referidas neste artigo exclui a imposição de penalidades, a cobrança de juros de mora e a atualização do valor monetário da base de cálculo do tributo.</p>
+        </div>
+      </details>
+      <details class="lei" id="ctn-art-101">
+        <summary><b>Art. 101</b> <span class="st">Vigência no espaço e no tempo</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">A vigência, no espaço e no tempo, da legislação tributária rege-se pelas disposições legais aplicáveis às normas jurídicas em geral, ressalvado o previsto neste Capítulo.</p>
+        </div>
+      </details>
+      <details class="lei" id="ctn-art-102">
+        <summary><b>Art. 102</b> <span class="st">Extraterritorialidade da legislação estadual, do DF e municipal</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">A legislação tributária dos Estados, do Distrito Federal e dos Municípios vigora, no País, fora dos respectivos territórios, nos limites em que lhe reconheçam extraterritorialidade os convênios de que participem, ou do que disponham esta ou outras leis de normas gerais expedidas pela União.</p>
+        </div>
+      </details>
+      <details class="lei" id="ctn-art-103">
+        <summary><b>Art. 103</b> <span class="st">Início da vigência</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Salvo disposição em contrário, entram em vigor:</p>
+          <p class="inc">I - os atos administrativos a que se refere o inciso I do art. 100, na data da sua publicação;</p>
+          <p class="inc">II - as decisões a que se refere o inciso II do art. 100, quanto a seus efeitos normativos, 30 (trinta) dias após a data da sua publicação;</p>
+          <p class="inc">III - os convênios a que se refere o inciso IV do art. 100, na data nêles prevista.</p>
+        </div>
+      </details>
+      <details class="lei" id="ctn-art-104">
+        <summary><b>Art. 104</b> <span class="st">Vigência no primeiro dia do exercício seguinte</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Entram em vigor no primeiro dia do exercício seguinte àquele em que ocorra a sua publicação os dispositivos de lei, referentes a impostos sobre o patrimônio ou a renda:</p>
+          <p class="inc">I - que instituem ou majoram tais impostos;</p>
+          <p class="inc">II - que definem novas hipóteses de incidência;</p>
+          <p class="inc">III - que extinguem ou reduzem isenções, salvo se a lei dispuser de maneira mais favorável ao contribuinte, e observado o disposto no artigo 178.</p>
+        </div>
+      </details>
+      <details class="lei" id="ctn-art-105">
+        <summary><b>Art. 105</b> <span class="st">Aplicação imediata a fatos futuros e pendentes</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">A legislação tributária aplica-se imediatamente aos fatos geradores futuros e aos pendentes, assim entendidos aquêles cuja ocorrência tenha tido início mas não esteja completa nos têrmos do artigo 116.</p>
+        </div>
+      </details>
+      <details class="lei" id="ctn-art-106">
+        <summary><b>Art. 106</b> <span class="st">Aplicação a ato ou fato pretérito</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">A lei aplica-se a ato ou fato pretérito:</p>
+          <p class="inc">I - em qualquer caso, quando seja expressamente interpretativa, excluída a aplicação de penalidade à infração dos dispositivos interpretados;</p>
+          <p class="inc">II - tratando-se de ato não definitivamente julgado:</p>
+          <p class="ali">a) quando deixe de defini-lo como infração;</p>
+          <p class="ali">b) quando deixe de tratá-lo como contrário a qualquer exigência de ação ou omissão, desde que não tenha sido fraudulento e não tenha implicado em falta de pagamento de tributo;</p>
+          <p class="ali">c) quando lhe comine penalidade menos severa que a prevista na lei vigente ao tempo da sua prática.</p>
+        </div>
+      </details>
+      <details class="lei" id="ctn-art-107">
+        <summary><b>Art. 107</b> <span class="st">Interpretação da legislação tributária</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">A legislação tributária será interpretada conforme o disposto neste Capítulo.</p>
+          <p class="par">§ 1º A resolução de dúvidas acerca da legislação tributária e aduaneira e a fixação de sua interpretação e aplicação serão efetuadas por meio do processo administrativo de solução de consulta ou por pareceres jurídicos, conforme o caso, nos termos da legislação específica.</p>
+          <p class="par">§ 2º A solução de consulta e os pareceres jurídicos terão efeitos vinculantes restritos, em cada caso, ao âmbito do órgão que os houver emitido.</p>
+          <p class="par">§ 3º A solução da consulta produzirá efeitos exclusivamente em relação ao consulente, sem prejuízo da vinculação da interpretação nela fixada no âmbito do órgão emissor, nos termos do § 2º deste artigo.</p>
+        </div>
+      </details>
+      <details class="lei" id="ctn-art-108">
+        <summary><b>Art. 108</b> <span class="st">Integração da legislação tributária</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Na ausência de disposição expressa, a autoridade competente para aplicar a legislação tributária utilizará sucessivamente, na ordem indicada:</p>
+          <p class="inc">I - a analogia;</p>
+          <p class="inc">II - os princípios gerais de direito tributário;</p>
+          <p class="inc">III - os princípios gerais de direito público;</p>
+          <p class="inc">IV - a eqüidade.</p>
+          <p class="par">§ 1º O emprêgo da analogia não poderá resultar na exigência de tributo não previsto em lei.</p>
+          <p class="par">§ 2º O emprêgo da eqüidade não poderá resultar na dispensa do pagamento de tributo devido.</p>
+        </div>
+      </details>
+      <details class="lei" id="ctn-art-109">
+        <summary><b>Art. 109</b> <span class="st">Princípios gerais de direito privado</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Os princípios gerais de direito privado utilizam-se para pesquisa da definição, do conteúdo e do alcance de seus institutos, conceitos e formas, mas não para definição dos respectivos efeitos tributários.</p>
+        </div>
+      </details>
+      <details class="lei" id="ctn-art-110">
+        <summary><b>Art. 110</b> <span class="st">Limites à alteração de institutos de direito privado</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">A lei tributária não pode alterar a definição, o conteúdo e o alcance de institutos, conceitos e formas de direito privado, utilizados, expressa ou implicitamente, pela Constituição Federal, pelas Constituições dos Estados, ou pelas Leis Orgânicas do Distrito Federal ou dos Municípios, para definir ou limitar competências tributárias.</p>
+        </div>
+      </details>
+      <details class="lei" id="ctn-art-111">
+        <summary><b>Art. 111</b> <span class="st">Interpretação literal</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Interpreta-se literalmente a legislação tributária que disponha sôbre:</p>
+          <p class="inc">I - suspensão ou exclusão do crédito tributário;</p>
+          <p class="inc">II - outorga de isenção;</p>
+          <p class="inc">III - dispensa do cumprimento de obrigações tributárias acessórias.</p>
+        </div>
+      </details>
+      <details class="lei" id="ctn-art-112">
+        <summary><b>Art. 112</b> <span class="st">Interpretação da lei que define infrações</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">A lei tributária que define infrações, ou lhe comina penalidades, interpreta-se da maneira mais favorável ao acusado, em caso de dúvida quanto:</p>
+          <p class="inc">I - à capitulação legal do fato;</p>
+          <p class="inc">II - à natureza ou às circunstâncias materiais do fato, ou à natureza ou extensão dos seus efeitos;</p>
+          <p class="inc">III - à autoria, imputabilidade, ou punibilidade;</p>
+          <p class="inc">IV - à natureza da penalidade aplicável, ou à sua graduação.</p>
+        </div>
+      </details>
+    </div>
+    <p class="small"><a href="#leis-guia">↑ Voltar ao guia de consulta</a> · <a href="#leis">↑ Início das leis</a></p>
+  </article>
+
+  <!-- LEI 6.404 -->
+  <article class="card" id="lei6404">
+    <span class="tag gold">Lei das S.A.</span>
+    <h3>Lei nº 6.404/1976</h3>
+    <p class="small">Arts. 176 a 182: demonstrações financeiras, escrituração, balanço patrimonial, grupos de contas e patrimônio líquido. Usados nos dois blocos de Contabilidade.</p>
+    <div class="lei-aviso"><b>Antes de ler:</b> o art. 179, inciso V (ativo diferido), e o art. 181 estão revogados pela Lei nº 11.941/2009. Por isso o art. 181 aparece sem redação vigente e o inciso V não aparece no texto do art. 179.</div>
+    <div class="lei-btns"><button type="button" data-leis="lei6404-artigos" data-acao="abrir">Abrir os 7 artigos</button><button type="button" data-leis="lei6404-artigos" data-acao="fechar">Fechar todos</button></div>
+    <div id="lei6404-artigos">
+<h4 class="lei-sec" id="lei6404-escrituracao">Demonstrações financeiras e escrituração <span>arts. 176 e 177</span></h4>
+      <details class="lei" id="lei6404-art-176">
+        <summary><b>Art. 176</b> <span class="st">Demonstrações financeiras ao fim do exercício</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">Ao fim de cada exercício social, a diretoria fará elaborar, com base na escrituração mercantil da companhia, as seguintes demonstrações financeiras, que deverão exprimir com clareza a situação do patrimônio da companhia e as mutações ocorridas no exercício:</p>
+          <p class="inc">I - balanço patrimonial;</p>
+          <p class="inc">II - demonstração dos lucros ou prejuízos acumulados;</p>
+          <p class="inc">III - demonstração do resultado do exercício; e</p>
+          <p class="inc">IV – demonstração dos fluxos de caixa; e</p>
+          <p class="inc">V – se companhia aberta, demonstração do valor adicionado.</p>
+          <p class="par">§ 1º As demonstrações de cada exercício serão publicadas com a indicação dos valores correspondentes das demonstrações do exercício anterior.</p>
+          <p class="par">§ 2º Nas demonstrações, as contas semelhantes poderão ser agrupadas; os pequenos saldos poderão ser agregados, desde que indicada a sua natureza e não ultrapassem 0,1 (um décimo) do valor do respectivo grupo de contas; mas é vedada a utilização de designações genéricas, como "diversas contas" ou "contas-correntes".</p>
+          <p class="par">§ 3º As demonstrações financeiras registrarão a destinação dos lucros segundo a proposta dos órgãos da administração, no pressuposto de sua aprovação pela assembléia-geral.</p>
+          <p class="par">§ 4º As demonstrações serão complementadas por notas explicativas e outros quadros analíticos ou demonstrações contábeis necessários para esclarecimento da situação patrimonial e dos resultados do exercício.</p>
+          <p class="par">§ 5o As notas explicativas devem:</p>
+          <p class="inc">I – apresentar informações sobre a base de preparação das demonstrações financeiras e das práticas contábeis específicas selecionadas e aplicadas para negócios e eventos significativos;</p>
+          <p class="inc">II – divulgar as informações exigidas pelas práticas contábeis adotadas no Brasil que não estejam apresentadas em nenhuma outra parte das demonstrações financeiras;</p>
+          <p class="inc">III – fornecer informações adicionais não indicadas nas próprias demonstrações financeiras e consideradas necessárias para uma apresentação adequada; e</p>
+          <p class="inc">IV – indicar:</p>
+          <p class="ali">a) os principais critérios de avaliação dos elementos patrimoniais, especialmente estoques, dos cálculos de depreciação, amortização e exaustão, de constituição de provisões para encargos ou riscos, e dos ajustes para atender a perdas prováveis na realização de elementos do ativo;</p>
+          <p class="ali">b) os investimentos em outras sociedades, quando relevantes (art. 247, parágrafo único);</p>
+          <p class="ali">c) o aumento de valor de elementos do ativo resultante de novas avaliações (art. 182, § 3o );</p>
+          <p class="ali">d) os ônus reais constituídos sobre elementos do ativo, as garantias prestadas a terceiros e outras responsabilidades eventuais ou contingentes;</p>
+          <p class="ali">e) a taxa de juros, as datas de vencimento e as garantias das obrigações a longo prazo;</p>
+          <p class="ali">f) o número, espécies e classes das ações do capital social;</p>
+          <p class="ali">g) as opções de compra de ações outorgadas e exercidas no exercício;</p>
+          <p class="ali">h) os ajustes de exercícios anteriores (art. 186, § 1o); e</p>
+          <p class="ali">i) os eventos subsequentes à data de encerramento do exercício que tenham, ou possam vir a ter, efeito relevante sobre a situação financeira e os resultados futuros da companhia.</p>
+          <p class="par">§ 6o A companhia fechada com patrimônio líquido, na data do balanço, inferior a R$ 2.000.000,00 (dois milhões de reais) não será obrigada à elaboração e publicação da demonstração dos fluxos de caixa.</p>
+          <p class="par">§ 7o A Comissão de Valores Mobiliários poderá, a seu critério, disciplinar de forma diversa o registro de que trata o § 3o deste artigo.</p>
+        </div>
+      </details>
+      <details class="lei" id="lei6404-art-177">
+        <summary><b>Art. 177</b> <span class="st">Escrituração e demonstrações financeiras</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">A escrituração da companhia será mantida em registros permanentes, com obediência aos preceitos da legislação comercial e desta Lei e aos princípios de contabilidade geralmente aceitos, devendo observar métodos ou critérios contábeis uniformes no tempo e registrar as mutações patrimoniais segundo o regime de competência.</p>
+          <p class="par">§ 1º As demonstrações financeiras do exercício em que houver modificação de métodos ou critérios contábeis, de efeitos relevantes, deverão indicá-la em nota e ressaltar esses efeitos.</p>
+          <p class="par">§ 2o A companhia observará exclusivamente em livros ou registros auxiliares, sem qualquer modificação da escrituração mercantil e das demonstrações reguladas nesta Lei, as disposições da lei tributária, ou de legislação especial sobre a atividade que constitui seu objeto, que prescrevam, conduzam ou incentivem a utilização de métodos ou critérios contábeis diferentes ou determinem registros, lançamentos ou ajustes ou a elaboração de outras demonstrações financeiras.</p>
+          <p class="inc">I – (revogado);</p>
+          <p class="inc">II – (revogado).</p>
+          <p class="par">§ 3o As demonstrações financeiras das companhias abertas observarão, ainda, as normas expedidas pela Comissão de Valores Mobiliários e serão obrigatoriamente submetidas a auditoria por auditores independentes nela registrados.</p>
+          <p class="par">§ 4º As demonstrações financeiras serão assinadas pelos administradores e por contabilistas legalmente habilitados.</p>
+          <p class="par">§ 5o As normas expedidas pela Comissão de Valores Mobiliários a que se refere o § 3o deste artigo deverão ser elaboradas em consonância com os padrões internacionais de contabilidade adotados nos principais mercados de valores mobiliários.</p>
+          <p class="par">§ 6o As companhias fechadas poderão optar por observar as normas sobre demonstrações financeiras expedidas pela Comissão de Valores Mobiliários para as companhias abertas.</p>
+        </div>
+      </details>
+      <h4 class="lei-sec" id="lei6404-balanco">Balanço patrimonial e patrimônio líquido <span>arts. 178 a 182</span></h4>
+      <details class="lei" id="lei6404-art-178">
+        <summary><b>Art. 178</b> <span class="st">Classificação das contas no balanço</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">No balanço, as contas serão classificadas segundo os elementos do patrimônio que registrem, e agrupadas de modo a facilitar o conhecimento e a análise da situação financeira da companhia.</p>
+          <p class="par">§ 1º No ativo, as contas serão dispostas em ordem decrescente de grau de liquidez dos elementos nelas registrados, nos seguintes grupos:</p>
+          <p class="inc">I – ativo circulante; e</p>
+          <p class="inc">II – ativo não circulante, composto por ativo realizável a longo prazo, investimentos, imobilizado e intangível.</p>
+          <p class="par">§ 2º No passivo, as contas serão classificadas nos seguintes grupos:</p>
+          <p class="inc">I – passivo circulante;</p>
+          <p class="inc">II – passivo não circulante; e</p>
+          <p class="inc">III – patrimônio líquido, dividido em capital social, reservas de capital, ajustes de avaliação patrimonial, reservas de lucros, ações em tesouraria e prejuízos acumulados.</p>
+          <p class="par">§ 3º Os saldos devedores e credores que a companhia não tiver direito de compensar serão classificados separadamente.</p>
+        </div>
+      </details>
+      <details class="lei" id="lei6404-art-179">
+        <summary><b>Art. 179</b> <span class="st">Classificação no ativo</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">As contas serão classificadas do seguinte modo:</p>
+          <p class="inc">I - no ativo circulante: as disponibilidades, os direitos realizáveis no curso do exercício social subseqüente e as aplicações de recursos em despesas do exercício seguinte;</p>
+          <p class="inc">II - no ativo realizável a longo prazo: os direitos realizáveis após o término do exercício seguinte, assim como os derivados de vendas, adiantamentos ou empréstimos a sociedades coligadas ou controladas (artigo 243), diretores, acionistas ou participantes no lucro da companhia, que não constituírem negócios usuais na exploração do objeto da companhia;</p>
+          <p class="inc">III - em investimentos: as participações permanentes em outras sociedades e os direitos de qualquer natureza, não classificáveis no ativo circulante, e que não se destinem à manutenção da atividade da companhia ou da empresa;</p>
+          <p class="inc">IV – no ativo imobilizado: os direitos que tenham por objeto bens corpóreos destinados à manutenção das atividades da companhia ou da empresa ou exercidos com essa finalidade, inclusive os decorrentes de operações que transfiram à companhia os benefícios, riscos e controle desses bens;</p>
+          <p class="inc">VI – no intangível: os direitos que tenham por objeto bens incorpóreos destinados à manutenção da companhia ou exercidos com essa finalidade, inclusive o fundo de comércio adquirido.</p>
+          <p class="par">Parágrafo único. Na companhia em que o ciclo operacional da empresa tiver duração maior que o exercício social, a classificação no circulante ou longo prazo terá por base o prazo desse ciclo.</p>
+          <p class="lei-aviso">O inciso V (ativo diferido) foi revogado pela Lei nº 11.941/2009 e não consta do texto compilado. O grupo "Resultados de Exercícios Futuros" aparece na página oficial apenas como título, sem contas vigentes.</p>
+        </div>
+      </details>
+      <details class="lei" id="lei6404-art-180">
+        <summary><b>Art. 180</b> <span class="st">Passivo circulante e não circulante</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">As obrigações da companhia, inclusive financiamentos para aquisição de direitos do ativo não circulante, serão classificadas no passivo circulante, quando se vencerem no exercício seguinte, e no passivo não circulante, se tiverem vencimento em prazo maior, observado o disposto no parágrafo único do art. 179 desta Lei.</p>
+        </div>
+      </details>
+      <details class="lei" id="lei6404-art-181">
+        <summary><b>Art. 181</b> <span class="st">Revogado pela Lei nº 11.941/2009</span></summary>
+        <div class="corpo-lei">
+          <p class="lei-aviso">Dispositivo revogado. O texto compilado no portal do Planalto não traz redação vigente para este artigo.</p>
+        </div>
+      </details>
+      <details class="lei" id="lei6404-art-182">
+        <summary><b>Art. 182</b> <span class="st">Capital social, reservas e ajustes de avaliação patrimonial</span></summary>
+        <div class="corpo-lei">
+          <p class="cap">A conta do capital social discriminará o montante subscrito e, por dedução, a parcela ainda não realizada.</p>
+          <p class="par">§ 1º Serão classificadas como reservas de capital as contas que registrarem:</p>
+          <p class="ali">a) a contribuição do subscritor de ações que ultrapassar o valor nominal e a parte do preço de emissão das ações sem valor nominal que ultrapassar a importância destinada à formação do capital social, inclusive nos casos de conversão em ações de debêntures ou partes beneficiárias;</p>
+          <p class="ali">b) o produto da alienação de partes beneficiárias e bônus de subscrição;</p>
+          <p class="ali">c) (revogada);</p>
+          <p class="ali">d) (revogada).</p>
+          <p class="par">§ 2° Será ainda registrado como reserva de capital o resultado da correção monetária do capital realizado, enquanto não-capitalizado.</p>
+          <p class="par">§ 3o Serão classificadas como ajustes de avaliação patrimonial, enquanto não computadas no resultado do exercício em obediência ao regime de competência, as contrapartidas de aumentos ou diminuições de valor atribuídos a elementos do ativo e do passivo, em decorrência da sua avaliação a valor justo, nos casos previstos nesta Lei ou, em normas expedidas pela Comissão de Valores Mobiliários, com base na competência conferida pelo § 3o do art. 177 desta Lei.</p>
+          <p class="par">§ 4º Serão classificados como reservas de lucros as contas constituídas pela apropriação de lucros da companhia.</p>
+          <p class="par">§ 5º As ações em tesouraria deverão ser destacadas no balanço como dedução da conta do patrimônio líquido que registrar a origem dos recursos aplicados na sua aquisição.</p>
+        </div>
+      </details>
+    </div>
+    <p class="small"><a href="#leis-guia">↑ Voltar ao guia de consulta</a> · <a href="#leis">↑ Início das leis</a></p>
+  </article>
+
+  <!-- ESTRUTURA CONCEITUAL -->
+  <article class="card" id="conceitual">
+    <span class="tag blue">Norma contábil</span><span class="tag gold">Resumo, não é texto legal</span>
+    <h3>Estrutura Conceitual para Relatório Financeiro</h3>
+    <p class="small">CPC 00 (R2) e NBC TG Estrutura Conceitual, convergidos com o material do IASB. Não é lei: é o pronunciamento que orienta a elaboração e a interpretação das normas contábeis. O texto abaixo é um <b>resumo para estudo</b>, não a transcrição oficial.</p>
+
+    <h4>1. Objetivo e usuários</h4>
+    <ul>
+      <li><b>Objetivo:</b> fornecer informação financeira útil a investidores, credores por empréstimo e outros credores, existentes e potenciais, na hora de decidir se fornecem recursos à entidade.</li>
+      <li><b>Outros usuários:</b> reguladores, público em geral e órgãos de governança também se beneficiam, mas as demonstrações de propósito geral não são desenhadas primariamente para eles.</li>
+      <li><b>Entidade que reporta:</b> não precisa coincidir com uma pessoa jurídica. Pode ser uma parte da entidade (divisão, por exemplo) ou um grupo econômico.</li>
+    </ul>
+
+    <h4>2. Premissas</h4>
+    <ul>
+      <li><b>Continuidade operacional:</b> as demonstrações são elaboradas supondo que a entidade continuará em operação no futuro previsível e sem intenção de encerrar as atividades.</li>
+      <li><b>Regime de competência:</b> os efeitos de transações e eventos são reconhecidos quando ocorrem, no período a que se referem, e não quando o caixa é recebido ou pago.</li>
+    </ul>
+
+    <h4>3. Características qualitativas</h4>
+    <div class="tablewrap narrow">
+      <table>
+        <tr><th>Grupo</th><th>Característica</th><th>Ideia central</th></tr>
+        <tr><td rowspan="2"><b>Fundamentais</b></td><td>Relevância</td><td>Capaz de fazer diferença nas decisões. Inclui valor preditivo, valor confirmatório e materialidade.</td></tr>
+        <tr><td>Representação fidedigna</td><td>Completa, neutra e isenta de erros. Retrata a forma e a substância econômica do fenômeno.</td></tr>
+        <tr><td rowspan="4"><b>De melhoria</b></td><td>Comparabilidade</td><td>Permite comparar a entidade no tempo e com outras entidades.</td></tr>
+        <tr><td>Verificabilidade</td><td>Observadores diferentes chegam a um consenso sobre a informação.</td></tr>
+        <tr><td>Tempestividade</td><td>Informação disponível a tempo de influenciar a decisão.</td></tr>
+        <tr><td>Compreensibilidade</td><td>Apresentação clara e concisa.</td></tr>
+      </table>
+    </div>
+    <p>O <b>custo</b> de gerar a informação é uma restrição pervasiva: o benefício da informação precisa justificar o custo.</p>
+
+    <h4>4. Elementos das demonstrações contábeis</h4>
+    <div class="tablewrap narrow">
+      <table>
+        <tr><th>Elemento</th><th>Definição (em resumo)</th></tr>
+        <tr><td><b>Ativo</b></td><td>Recurso econômico presente, controlado pela entidade, decorrente de eventos passados. O recurso é um direito com potencial de gerar benefícios econômicos.</td></tr>
+        <tr><td><b>Passivo</b></td><td>Obrigação presente da entidade de transferir um recurso econômico, decorrente de eventos passados.</td></tr>
+        <tr><td><b>Patrimônio líquido</b></td><td>Interesse residual nos ativos da entidade após a dedução de todos os passivos.</td></tr>
+        <tr><td><b>Receitas</b></td><td>Aumentos nos ativos ou reduções nos passivos que resultam em aumento do patrimônio líquido, exceto contribuições dos detentores de direitos sobre o patrimônio líquido.</td></tr>
+        <tr><td><b>Despesas</b></td><td>Reduções nos ativos ou aumentos nos passivos que resultam em redução do patrimônio líquido, exceto distribuições aos detentores de direitos sobre o patrimônio líquido.</td></tr>
+      </table>
+    </div>
+
+    <h4>5. Reconhecimento, mensuração e divulgação</h4>
+    <ul>
+      <li><b>Reconhecimento:</b> incluir um item nas demonstrações quando ele atende à definição de elemento e fornece informação relevante e com representação fidedigna, considerando o custo.</li>
+      <li><b>Mensuração:</b> o valor pelo qual o elemento é reconhecido. A Estrutura Conceitual admite duas bases principais: <b>custo histórico</b> e <b>valor corrente</b> (valor justo, valor em uso, valor de cumprimento e custo corrente).</li>
+      <li><b>Baixa:</b> retirar um ativo ou passivo do balanço quando ele deixa de atender à definição de elemento.</li>
+      <li><b>Apresentação e divulgação:</b> informar o que é relevante, de forma agregada ou desagregada, sem esconder informação material.</li>
+    </ul>
+
+    <h4>6. Capital e manutenção de capital</h4>
+    <ul>
+      <li><b>Conceito financeiro:</b> capital é o patrimônio líquido. O lucro existe quando o patrimônio líquido no fim do período supera o do início, deduídas as contribuições e distribuições aos donos.</li>
+      <li><b>Conceito físico:</b> capital é a capacidade produtiva da entidade. O lucro existe só quando essa capacidade é mantida ou aumentada no período.</li>
+    </ul>
+    <p class="small"><a href="#leis-guia">↑ Voltar ao guia de consulta</a> · <a href="#hoje">↑ Topo</a></p>
+  </article>
+</section>
+
 <footer id="fontes">
   <div class="wrap" style="padding:0">
-    <p><b>Fontes e base legal.</b> Edital nº 1/2026 da Receita Federal do Brasil (FGV), publicado em 18/12/2026, e seu Anexo I. Constituição Federal de 1988, arts. 145 a 152 e 195. Código Tributário Nacional, Lei 5.172/1966, arts. 3º, 4º, 7º, 8º, 96 a 108. Lei 6.404/1976, arts. 177 a 182. Estrutura Conceitual para Relatório Financeiro e demais NBC TG do CFC. DAMA-DMBOK para conceitos de governança e qualidade de dados. Pro Git para comandos de versionamento.</p>
+    <p><b>Fontes e base legal.</b> Edital nº 1/2026 da Receita Federal do Brasil (FGV), publicado em 18/12/2026, e seu Anexo I. Constituição Federal de 1988, arts. 145 a 162, 177 e 195; Código Tributário Nacional, Lei nº 5.172/1966, arts. 1º a 8º e 96 a 112; Lei nº 6.404/1976, arts. 176 a 182. Os textos legais da seção Leis e bases legais foram copiados do portal do Planalto (texto compilado) em 18/12/2026. Estrutura Conceitual para Relatório Financeiro (CPC 00 R2 e NBC TG), DAMA-DMBOK e Pro Git foram resumidos para estudo.</p>
     <p>Resumos elaborados para estudo. Em caso de divergência, prevalecem o edital, a lei e os pronunciamentos oficiais. Atualizado em 18/12/2026.</p>
     <p><a href="#hoje">Voltar ao topo</a></p>
   </div>
 </footer>
 
 </main>
+
+<script>
+(function(){
+  function abrirAlvo(hash){
+    var id = (hash || location.hash || '').slice(1);
+    if(!id) return;
+    try { id = decodeURIComponent(id); } catch(e){}
+    var el = document.getElementById(id);
+    if(!el) return;
+    var d = el.tagName === 'DETAILS' ? el : (el.closest ? el.closest('details.lei') : null);
+    if(d){ d.open = true; }
+    setTimeout(function(){ el.scrollIntoView({block:'start'}); }, 30);
+  }
+  document.addEventListener('click', function(e){
+    var t = e.target;
+    var btn = t.closest ? t.closest('button[data-leis]') : null;
+    if(btn){
+      var box = document.getElementById(btn.getAttribute('data-leis'));
+      if(box){
+        var abrir = btn.getAttribute('data-acao') === 'abrir';
+        var lista = box.querySelectorAll('details.lei');
+        for(var i = 0; i < lista.length; i++){ lista[i].open = abrir; }
+      }
+      return;
+    }
+    var a = t.closest ? t.closest('a[href^="#"]') : null;
+    if(a){
+      var h = a.getAttribute('href');
+      if(h && h.length > 1){ setTimeout(function(){ abrirAlvo(h); }, 0); }
+    }
+  });
+  window.addEventListener('hashchange', function(){ abrirAlvo(location.hash); });
+  window.addEventListener('load', function(){ if(location.hash){ setTimeout(function(){ abrirAlvo(location.hash); }, 80); } });
+})();
+</script>
+
 </body>
 </html>
