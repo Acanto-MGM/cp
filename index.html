@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b3d2e">
+<title>Auditor-Fiscal RFB 2026 · Estudo de 18 e 19/12</title>
+<meta name="description" content="Material de estudo de dois dias para o concurso de Auditor-Fiscal da Receita Federal (Edital 1/2026, FGV): teoria, resumos e questões comentadas.">
+<style>
+:root{
+  --bg:#f2f5f2; --ink:#15221c; --muted:#5a6b62; --card:#ffffff;
+  --brand:#0b3d2e; --brand2:#14664d; --gold:#c98a12; --line:#e0e7e2;
+  --soft:#eef5f0; --warnbg:#fff6e3; --warnline:#d99a1e;
+  --ok:#0c6b43; --codebg:#eef2f5;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:56px}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.62;font-size:17px;-webkit-text-size-adjust:100%}
+.hero{background:linear-gradient(150deg,#082e22 0%,#0f513c 60%,#17664d 100%);color:#fff;padding:30px 0 26px}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px}
+.eyebrow{display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#f3d189;border:1px solid rgba(243,209,137,.45);padding:3px 10px;border-radius:999px}
+.hero h1{font-size:1.72rem;line-height:1.2;margin:12px 0 6px;font-weight:800}
+.hero p.sub{margin:0;color:#d8e9e1;font-size:1rem}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.facts span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:5px 11px;border-radius:999px;font-size:.83rem}
+.topnav{position:sticky;top:0;z-index:10;background:rgba(242,245,242,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topnav .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:8px;padding-bottom:8px}
+.topnav a{flex:0 0 auto;text-decoration:none;color:var(--brand);font-weight:700;font-size:.86rem;padding:7px 13px;border-radius:999px;background:#fff;border:1px solid var(--line)}
+.topnav a:hover{background:var(--soft)}
+main{padding:22px 0 40px}
+.dayhead{margin:22px 0 12px}
+.dayhead .kicker{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.dayhead h2{margin:4px 0 2px;font-size:1.5rem;line-height:1.2;color:var(--brand)}
+.dayhead p{margin:0;color:var(--muted);font-size:.95rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 20px;margin:14px 0;box-shadow:0 1px 2px rgba(16,40,30,.04)}
+.card h3{margin:2px 0 10px;font-size:1.22rem;line-height:1.25;color:var(--brand)}
+.card h4{margin:20px 0 6px;font-size:1.02rem;color:var(--brand2)}
+.card p{margin:8px 0}
+.tag{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--soft);color:var(--brand);padding:3px 9px;border-radius:999px;margin-right:6px;vertical-align:middle}
+.tag.gold{background:#fbf0d8;color:#8a5c05}
+.tag.blue{background:#e6eef8;color:#1d4e89}
+.muted{color:var(--muted)}
+ul,ol{padding-left:22px;margin:8px 0}
+li{margin:4px 0}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:.93rem}
+th,td{text-align:left;padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);color:var(--brand);font-size:.82rem;text-transform:uppercase;letter-spacing:.04em}
+tr:last-child td{border-bottom:0}
+.tablewrap.narrow table{min-width:0}
+.base{background:#f0f4f7;border-left:4px solid #6b8299;border-radius:8px;padding:9px 13px;margin:11px 0;font-size:.93rem;color:#243440}
+.pegadinha{background:var(--warnbg);border-left:4px solid var(--warnline);border-radius:8px;padding:9px 13px;margin:12px 0;font-size:.95rem}
+.mnemo{background:#eaf5ef;border:1px dashed #9bc7b2;border-radius:10px;padding:9px 13px;margin:12px 0;font-size:.95rem}
+.schedule{display:grid;grid-template-columns:1fr;gap:8px;margin:10px 0 4px}
+.slot{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 13px}
+.slot .time{flex:0 0 62px;font-weight:800;color:var(--brand);font-size:.9rem;padding-top:1px}
+.slot .what{font-size:.95rem}
+.slot .what b{display:block;color:var(--ink)}
+.q{background:#fbfcfb;border:1px solid var(--line);border-radius:12px;padding:13px 14px;margin:16px 0}
+.q .num{font-weight:800;color:var(--brand);font-size:.86rem;letter-spacing:.03em;text-transform:uppercase}
+.q .enunciado{margin:5px 0 8px;font-weight:600}
+.alts{list-style:none;padding:0;margin:0}
+.alts li{padding:3px 0;font-size:.96rem}
+details.gab{margin-top:10px;background:#eaf5ef;border:1px solid #c6e0d3;border-radius:10px;overflow:hidden}
+details.gab summary{cursor:pointer;list-style:none;padding:9px 13px;font-weight:700;color:var(--brand);font-size:.92rem}
+details.gab summary::-webkit-details-marker{display:none}
+details.gab summary::before{content:"▸ ";display:inline-block;margin-right:2px}
+details.gab[open] summary::before{content:"▾ "}
+details.gab .corpo{padding:0 13px 11px;border-top:1px solid #c6e0d3;font-size:.94rem}
+details.gab .corpo p{margin:7px 0}
+.answer{display:inline-block;background:var(--brand);color:#fff;font-weight:800;border-radius:8px;padding:1px 9px;font-size:.88rem}
+.callout{background:#0b3d2e;color:#eaf5ef;border-radius:14px;padding:16px 18px;margin:14px 0}
+.callout h4{color:#f3d189;margin:0 0 6px}
+.callout ul{margin:4px 0 0}
+.callout a{color:#f3d189}
+.checklist{list-style:none;padding:0}
+.checklist li{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px dashed var(--line)}
+.checklist input{margin-top:5px;width:18px;height:18px;accent-color:var(--brand);flex:0 0 auto}
+.checklist label{font-size:.96rem}
+.nextgrid{display:grid;grid-template-columns:1fr;gap:10px}
+.nextgrid .box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.nextgrid .box b{color:var(--brand)}
+.pill-row{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.pill{font-size:.82rem;background:var(--soft);color:var(--brand);border-radius:999px;padding:3px 10px;font-weight:600}
+footer{border-top:1px solid var(--line);padding:20px 0 34px;color:var(--muted);font-size:.86rem}
+footer a{color:var(--brand)}
+code{background:var(--codebg);padding:1px 5px;border-radius:5px;font-size:.9em}
+.small{font-size:.86rem;color:var(--muted)}
+@media (min-width:640px){
+  .hero h1{font-size:2.1rem}
+  .schedule{grid-template-columns:repeat(3,1fr)}
+  .slot{flex-direction:column;gap:2px}
+  .nextgrid{grid-template-columns:repeat(3,1fr)}
+}
+@media print{
+  .topnav{display:none}
+  body{background:#fff}
+  .card{break-inside:avoid;box-shadow:none}
+  details.gab{display:block}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Edital 1/2026 · FGV</span>
+    <h1>Auditor-Fiscal da Receita Federal</h1>
+    <p class="sub">Material de estudo de dois dias: sexta, 18/12, e sábado, 19/12 de 2026.</p>
+    <div class="facts">
+      <span>Prova provável: 21/03/2027</span>
+      <span>93 dias pela frente</span>
+      <span>Meta: 3h por dia</span>
+      <span>Inscrições: 21/12 a 04/02</span>
+    </div>
+  </div>
+</header>
+
+<nav class="topnav" aria-label="Navegação do material">
+  <div class="wrap">
+    <a href="#hoje">Hoje · 18/12</a>
+    <a href="#amanha">Amanhã · 19/12</a>
+    <a href="#metodo">Como estudar</a>
+    <a href="#fontes">Fontes</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ============================== DIA 1 ============================== -->
+<section id="hoje">
+  <div class="dayhead">
+    <div class="kicker">Dia 1 · Sexta-feira, 18 de dezembro</div>
+    <h2>Base de Contabilidade, Direito Tributário e leitura de textos</h2>
+    <p>Fase 1 do plano. Hoje você abre três frentes que valem muito na prova: patrimônio, limitações ao poder de tributar e interpretação de textos.</p>
+  </div>
+
+  <div class="schedule">
+    <div class="slot"><div class="time">1h30</div><div class="what"><b>Contabilidade Geral e Avançada</b>Estrutura Conceitual, patrimônio e equação fundamental</div></div>
+    <div class="slot"><div class="time">1h00</div><div class="what"><b>Direito Tributário</b>Competência, princípios, imunidades e vedações</div></div>
+    <div class="slot"><div class="time">0h30</div><div class="what"><b>Língua Portuguesa</b>Interpretação de textos e tipos textuais</div></div>
+  </div>
+
+  <!-- CONTABILIDADE I -->
+  <article class="card" id="contabilidade-1">
+    <span class="tag">Bloco 1 · 1h30</span><span class="tag gold">Contabilidade · 12 questões no edital</span>
+    <h3>Contabilidade: Estrutura Conceitual e patrimônio</h3>
+    <p class="small"><b>No edital:</b> Estrutura Conceitual (NBC TG); patrimônio, ativo, passivo e situação líquida; equação fundamental; características fundamentais e de melhoria da informação contábil; entidade que reporta versus pessoa jurídica.</p>
+
+    <h4>1. Para que serve a Estrutura Conceitual</h4>
+    <p>É o conjunto de conceitos que sustenta a elaboração e a divulgação das demonstrações contábeis. Ela orienta o desenvolvimento das normas e o julgamento profissional, mas não substitui a norma específica de cada assunto.</p>
+    <p><b>Objetivo do relatório contábil-financeiro:</b> oferecer informações sobre a entidade que reporta que sejam úteis a investidores, credores por empréstimo e outros credores, existentes e potenciais (os provedores de recursos), na hora de decidir se fornecem recursos à entidade.</p>
+
+    <h4>2. Características qualitativas da informação</h4>
+    <div class="tablewrap narrow">
+      <table>
+        <tr><th>Grupo</th><th>Característica</th><th>O que significa</th></tr>
+        <tr><td rowspan="2"><b>Fundamentais</b></td><td>Relevância</td><td>Capaz de fazer diferença nas decisões. Inclui valor preditivo, valor confirmatório e materialidade.</td></tr>
+        <tr><td>Representação fidedigna</td><td>Completa, neutra e isenta de erros. Retrata a realidade econômica.</td></tr>
+        <tr><td rowspan="4"><b>De melhoria</b></td><td>Comparabilidade</td><td>Permite comparar a entidade no tempo e com outras entidades.</td></tr>
+        <tr><td>Verificabilidade</td><td>Observadores diferentes chegam a um consenso sobre a informação.</td></tr>
+        <tr><td>Tempestividade</td><td>Informação disponível a tempo de influenciar a decisão.</td></tr>
+        <tr><td>Compreensibilidade</td><td>Classificada e apresentada de forma clara e concisa.</td></tr>
+      </table>
+    </div>
+    <p>O <b>custo</b> de gerar a informação é uma restrição pervasiva: o benefício precisa superar o custo.</p>
+    <div class="pegadinha"><b>Pegadinha de prova:</b> a FGV troca os grupos. Relevância e representação fidedigna são <b>fundamentais</b>. Comparabilidade e tempestividade são <b>de melhoria</b>. Materialidade é um aspecto da relevância, não uma característica autônoma. "Confiabilidade" e "prudência" não aparecem como características na Estrutura Conceitual atual.</div>
+
+    <h4>3. Pressupostos e elementos</h4>
+    <ul>
+      <li><b>Regime de competência:</b> os efeitos de transações e eventos são reconhecidos quando ocorrem, no período a que se referem, e não quando o caixa entra ou sai.</li>
+      <li><b>Continuidade:</b> as demonstrações pressupõem que a entidade continuará em operação no futuro previsível, sem intenção de encerrar as atividades.</li>
+    </ul>
+    <div class="tablewrap narrow">
+      <table>
+        <tr><th>Elemento</th><th>Definição da Estrutura Conceitual</th></tr>
+        <tr><td><b>Ativo</b></td><td>Recurso econômico presente, controlado pela entidade, como resultado de eventos passados.</td></tr>
+        <tr><td><b>Passivo</b></td><td>Obrigação presente da entidade de transferir um recurso econômico como resultado de eventos passados.</td></tr>
+        <tr><td><b>Patrimônio líquido</b></td><td>Participação residual nos ativos da entidade após a dedução de todos os seus passivos.</td></tr>
+        <tr><td><b>Receitas</b></td><td>Aumentos nos ativos ou reduções nos passivos que resultam em aumentos no patrimônio líquido, exceto contribuições dos detentores de direitos sobre o patrimônio líquido.</td></tr>
+        <tr><td><b>Despesas</b></td><td>Reduções nos ativos ou aumentos nos passivos que resultam em reduções no patrimônio líquido, exceto distribuições aos detentores de direitos sobre o patrimônio líquido.</td></tr>
+      </table>
+    </div>
+    <p><b>Entidade que reporta não é sinônimo de pessoa jurídica.</b> Pode ser uma parte de uma entidade (uma divisão, por exemplo) ou abranger mais de uma pessoa jurídica (um grupo econômico). O importante é delimitar o perímetro do que está sendo reportado.</p>
+
+    <h4>4. Patrimônio e equação fundamental</h4>
+    <div class="tablewrap narrow">
+      <table>
+        <tr><th>Grupo</th><th>Conceito</th><th>Exemplos</th></tr>
+        <tr><td><b>Ativo</b></td><td>Bens e direitos: aplicação de recursos.</td><td>Caixa, estoques, duplicatas a receber, imobilizado, intangível.</td></tr>
+        <tr><td><b>Passivo exigível</b></td><td>Obrigações com terceiros: capital de terceiros.</td><td>Fornecedores, empréstimos, salários a pagar, impostos a recolher.</td></tr>
+        <tr><td><b>Patrimônio líquido</b></td><td>Riqueza própria dos sócios: capital próprio.</td><td>Capital social, reservas, ajustes de avaliação patrimonial, ações em tesouraria, prejuízos acumulados.</td></tr>
+      </table>
+    </div>
+    <div class="mnemo"><b>Equação fundamental:</b> Ativo = Passivo + Patrimônio Líquido. Ou, de forma equivalente: Patrimônio Líquido = Ativo - Passivo. O ativo total também é chamado de patrimônio bruto.</div>
+    <div class="tablewrap narrow">
+      <table>
+        <tr><th>Situação</th><th>Relação</th><th>Nome</th></tr>
+        <tr><td>Ativo maior que Passivo</td><td>PL positivo</td><td>Situação líquida positiva (superavitária)</td></tr>
+        <tr><td>Ativo igual a Passivo</td><td>PL igual a zero</td><td>Situação líquida nula</td></tr>
+        <tr><td>Ativo menor que Passivo</td><td>PL negativo</td><td>Passivo a descoberto (situação líquida deficitária)</td></tr>
+      </table>
+    </div>
+
+    <h4>5. Estrutura do Balanço Patrimonial (Lei 6.404/1976, art. 178)</h4>
+    <ul>
+      <li><b>Ativo:</b> Circulante e Não Circulante (realizável a longo prazo, investimentos, imobilizado e intangível).</li>
+      <li><b>Passivo:</b> Circulante e Não Circulante.</li>
+      <li><b>Patrimônio líquido:</b> capital social, reservas de capital, ajustes de avaliação patrimonial, reservas de lucros, ações em tesouraria e prejuízos acumulados.</li>
+    </ul>
+    <div class="pegadinha"><b>Pegadinhas:</b> (1) Ativo não exige propriedade jurídica, exige <b>controle</b> e potencial de gerar benefícios econômicos. (2) O patrimônio líquido não é uma dívida da entidade com ela mesma. (3) O passivo a descoberto aparece como conta redutora dentro do patrimônio líquido, com saldo devedor.</div>
+  </article>
+
+  <!-- DIREITO TRIBUTÁRIO I -->
+  <article class="card" id="tributario-1">
+    <span class="tag">Bloco 2 · 1h00</span><span class="tag gold">Direito Tributário · 12 questões no edital</span>
+    <h3>Direito Tributário: competência, limitações, princípios e imunidades</h3>
+    <p class="small"><b>No edital:</b> competência tributária; limitações constitucionais ao poder de tributar; imunidades; princípios constitucionais tributários; tributos: conceito, espécies, elementos e classificação.</p>
+
+    <h4>1. Competência tributária</h4>
+    <p>É a capacidade de <b>instituir tributos</b> por meio de lei, atribuída pela Constituição à União, aos Estados, ao Distrito Federal e aos Municípios (arts. 145 a 156 da CF).</p>
+    <div class="base"><b>CTN, art. 7º:</b> "A competência tributária é indelegável, salvo atribuição das funções de arrecadar ou fiscalizar tributos, ou de executar leis, serviços, atos ou decisões administrativas em matéria tributária, conferida por uma pessoa jurídica de direito público a outra."</div>
+    <ul>
+      <li><b>Indelegável:</b> só a lei do próprio ente institui e majora o tributo. O que se delega é a <b>capacidade tributária ativa</b> (arrecadar, fiscalizar, executar).</li>
+      <li><b>Facultativa:</b> o ente pode ou não instituir o tributo previsto na Constituição.</li>
+      <li><b>Incaducável:</b> o não exercício não transfere a competência a outro ente (CTN, art. 8º).</li>
+      <li><b>Inalterável:</b> depende de emenda à Constituição para mudar.</li>
+      <li>Delegação a pessoa de direito privado apenas para <b>arrecadar</b> não é delegação de competência (CTN, art. 7º, § 3º).</li>
+    </ul>
+
+    <h4>2. Limitações ao poder de tributar (CF, arts. 150 a 152)</h4>
+    <div class="tablewrap narrow">
+      <table>
+        <tr><th>Princípio</th><th>Base</th><th>Ideia central</th></tr>
+        <tr><td>Legalidade</td><td>Art. 150, I</td><td>Exigir ou aumentar tributo só por lei. Exceção: alíquotas de II, IE, IPI e IOF podem ser alteradas pelo Executivo (art. 153, § 1º).</td></tr>
+        <tr><td>Isonomia</td><td>Art. 150, II</td><td>Proibido tratar de forma desigual contribuintes em situação equivalente, inclusive por profissão ou função exercida.</td></tr>
+        <tr><td>Irretroatividade</td><td>Art. 150, III, a</td><td>A lei não alcança fatos geradores anteriores ao início da sua vigência.</td></tr>
+        <tr><td>Anterioridade (de exercício)</td><td>Art. 150, III, b</td><td>Não cobrar no mesmo exercício financeiro em que a lei foi publicada.</td></tr>
+        <tr><td>Noventena</td><td>Art. 150, III, c</td><td>Aguardar 90 dias da publicação da lei que instituiu ou majorou o tributo.</td></tr>
+        <tr><td>Capacidade contributiva</td><td>Art. 145, § 1º</td><td>Sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte.</td></tr>
+        <tr><td>Vedação ao confisco</td><td>Art. 150, IV</td><td>O tributo não pode consumir a riqueza de forma confiscatória.</td></tr>
+        <tr><td>Liberdade de tráfego</td><td>Art. 150, V</td><td>Proibido limitar o trânsito de pessoas ou bens por meio de tributos, salvo pedágio.</td></tr>
+        <tr><td>Uniformidade geográfica</td><td>Art. 151, I</td><td>Vedado à União criar tributo não uniforme no território ou com preferência entre entes; admite-se incentivo para equilibrar regiões.</td></tr>
+        <tr><td>Não discriminação por origem ou destino</td><td>Art. 152</td><td>Vedado a Estados, DF e Municípios estabelecer diferença tributária entre bens e serviços em razão da procedência ou do destino.</td></tr>
+      </table>
+    </div>
+
+    <h4>3. Exceções que mais caem em prova</h4>
+    <ul>
+      <li><b>Não se sujeitam à anterioridade de exercício nem à noventena (art. 150, § 1º):</b> Imposto de Importação (II), Imposto de Exportação (IE), Imposto sobre Operações Financeiras (IOF), empréstimo compulsório para calamidade pública ou guerra externa (art. 148, I) e impostos extraordinários de guerra (art. 154, II).</li>
+      <li><b>Exceção apenas à anterioridade de exercício, mas ainda sujeito à noventena:</b> IPI (art. 153, IV). Ele aparece na lista da alínea b e não na da alínea c.</li>
+      <li><b>Exceções à noventena, mas não à anterioridade de exercício:</b> Imposto de Renda (art. 153, III) e a fixação da base de cálculo do ITCMD (art. 155, III) e do IPTU (art. 156, I).</li>
+      <li><b>Contribuições da seguridade social (art. 195, § 6º):</b> não se sujeitam à anterioridade de exercício, mas observam o prazo de 90 dias.</li>
+      <li><b>CIDE-combustíveis (art. 177, § 4º):</b> dispensa apenas a anterioridade de exercício.</li>
+    </ul>
+    <div class="mnemo"><b>Mnemônico clássico:</b> "II, IE, IPI, IOF" podem ter alíquota modificada por decreto do Executivo. Para não errar: o IPI espera 90 dias, o IR não espera 90 dias mas espera o exercício seguinte; II, IE e IOF não esperam nenhum dos dois. Impostos extraordinários de guerra e empréstimo para calamidade também não esperam nada.</div>
+
+    <h4>4. Imunidades (CF, art. 150, VI)</h4>
+    <p>Imunidade é vedação constitucional de instituir impostos sobre determinadas pessoas, bens ou serviços. Não confundir com isenção, que é dispensa legal em matéria de tributos em geral.</p>
+    <div class="tablewrap narrow">
+      <table>
+        <tr><th>Alínea</th><th>Imunidade</th><th>Cuidados</th></tr>
+        <tr><td>a</td><td>Recíproca: patrimônio, renda ou serviços da União, Estados, DF e Municípios</td><td>Estende-se a autarquias e fundações públicas mantidas pelo Poder Público, além da empresa pública prestadora de serviço postal, quanto ao que esteja vinculado às finalidades essenciais (art. 150, § 2º, com redação da EC 132/2023).</td></tr>
+        <tr><td>b</td><td>Entidades religiosas e templos de qualquer culto, inclusive organizações assistenciais e beneficentes</td><td>Redação dada pela EC 132/2023. Alcança somente o patrimônio, a renda e os serviços ligados às finalidades essenciais (art. 150, § 4º).</td></tr>
+        <tr><td>c</td><td>Partidos políticos e fundações, entidades sindicais dos trabalhadores, instituições de educação e de assistência social sem fins lucrativos</td><td>Exige o atendimento dos requisitos da lei e limita-se às finalidades essenciais.</td></tr>
+        <tr><td>d</td><td>Livros, jornais, periódicos e o papel destinado à sua impressão</td><td>Clássica na prova da RFB.</td></tr>
+        <tr><td>e</td><td>Fonogramas e videofonogramas musicais produzidos no Brasil, com autores ou artistas brasileiros, e suportes materiais ou arquivos digitais</td><td>Ressalvada a réplica industrial de mídias ópticas de leitura a laser (EC 75/2013).</td></tr>
+      </table>
+    </div>
+    <p>A imunidade recíproca não protege o patrimônio usado em <b>atividade econômica</b> com preços ou tarifas do usuário, nem desobriga o promitente comprador de pagar imposto sobre o imóvel (art. 150, § 3º).</p>
+    <div class="pegadinha"><b>Pegadinhas:</b> imunidade recíproca vale para impostos, não para taxas e contribuições em geral. A imunidade dos livros protege o papel de impressão, não os demais insumos. Templo não é imune a qualquer tributo, só a impostos sobre o patrimônio, a renda e os serviços ligados ao culto.</div>
+
+    <h4>5. Tributo: conceito, espécies e elementos</h4>
+    <div class="base"><b>CTN, art. 3º:</b> "Tributo é toda prestação pecuniária compulsória, em moeda ou cujo valor nela se possa exprimir, que não constitua sanção de ato ilícito, instituída em lei e cobrada mediante atividade administrativa plenamente vinculada."</div>
+    <ul>
+      <li><b>Espécies (CF e CTN):</b> impostos, taxas, contribuição de melhoria (art. 145), empréstimos compulsórios (art. 148), contribuições sociais, de intervenção no domínio econômico e de interesse das categorias profissionais ou econômicas (art. 149) e contribuição para o custeio do serviço de iluminação pública (art. 149-A).</li>
+      <li><b>Elementos:</b> fato gerador, sujeito ativo, sujeito passivo, base de cálculo, alíquota e obrigação tributária (principal e acessória).</li>
+      <li><b>Classificação:</b> fiscais e extrafiscais; diretos e indiretos; reais e pessoais; fixos, proporcionais, progressivos e regressivos; vinculados e não vinculados.</li>
+      <li><b>Natureza jurídica (CTN, art. 4º):</b> determinada pelo fato gerador, não pelo nome da figura nem pela destinação do dinheiro.</li>
+    </ul>
+  </article>
+
+  <!-- PORTUGUÊS -->
+  <article class="card" id="portugues-1">
+    <span class="tag">Bloco 3 · 0h30</span><span class="tag blue">Língua Portuguesa · 10 questões no edital</span>
+    <h3>Português: interpretação de textos e tipos textuais</h3>
+    <p class="small"><b>No edital:</b> compreensão e interpretação de textos de gêneros variados; tipos ou modos de organização textual (narração, descrição, argumentação); semântica; coesão e coerência; reescrita de frases.</p>
+
+    <h4>1. Compreensão não é interpretação</h4>
+    <ul>
+      <li><b>Compreensão:</b> localiza o que está explicitamente escrito. Pergunta do tipo "segundo o texto".</li>
+      <li><b>Interpretação:</b> extrai conclusões que decorrem do que está escrito. Pergunta do tipo "infere-se".</li>
+      <li><b>Inferência válida</b> é a que se apoia em evidências do texto. Alternativa que vai além do texto, generaliza ou imagina não vale.</li>
+    </ul>
+
+    <h4>2. Método de 4 passos para questões de leitura</h4>
+    <ol>
+      <li>Leia a pergunta primeiro para saber o que caçar.</li>
+      <li>Leia o texto marcando tese, conectivos e palavras-chave.</li>
+      <li>Volte ao texto a cada alternativa e encontre a linha que a sustenta ou a derruba.</li>
+      <li>Elimine alternativas que extrapolam, generalizam, restringem, trocam a causa pelo efeito ou usam absolutos ("sempre", "nunca", "exclusivamente").</li>
+    </ol>
+
+    <h4>3. Tipos ou modos de organização textual</h4>
+    <div class="tablewrap narrow">
+      <table>
+        <tr><th>Tipo</th><th>Marca principal</th><th>Pergunta que responde</th></tr>
+        <tr><td>Narração</td><td>Sequência temporal, personagens, ação, narrador</td><td>O que aconteceu?</td></tr>
+        <tr><td>Descrição</td><td>Retrato simultâneo, características, adjetivação, sensações</td><td>Como é?</td></tr>
+        <tr><td>Argumentação</td><td>Tese, argumentos, refutação, conclusão</td><td>Por que devo concordar?</td></tr>
+        <tr><td>Exposição</td><td>Apresentação objetiva de conceitos e dados</td><td>O que é ou como funciona?</td></tr>
+        <tr><td>Injunção</td><td>Ordens, instruções, verbos no imperativo</td><td>Como fazer?</td></tr>
+      </table>
+    </div>
+    <p class="small">Um mesmo texto costuma misturar modos. O que a prova pede é o tipo <b>predominante</b>.</p>
+    <p><b>Tipo textual x gênero textual:</b> tipo é a estrutura (narração, argumentação); gênero é a forma concreta de circulação (notícia, edital, editorial, e-mail, receita).</p>
+
+    <h4>4. Coesão e coerência</h4>
+    <ul>
+      <li><b>Coesão referencial:</b> retomada por pronomes (anáfora), antecipação (catáfora), sinônimos, hipônimos, elipse, repetição.</li>
+      <li><b>Coesão sequencial:</b> conectivos que ligam ideias e parágrafos.</li>
+      <li><b>Coerência:</b> sentido global, ausência de contradição e progressão lógica das ideias.</li>
+    </ul>
+    <div class="tablewrap narrow">
+      <table>
+        <tr><th>Relação</th><th>Conectivos típicos</th></tr>
+        <tr><td>Adição</td><td>e, além disso, também, ainda</td></tr>
+        <tr><td>Oposição</td><td>mas, porém, contudo, entretanto, todavia</td></tr>
+        <tr><td>Causa</td><td>porque, pois, já que, uma vez que</td></tr>
+        <tr><td>Consequência</td><td>portanto, logo, assim, de modo que</td></tr>
+        <tr><td>Concessão</td><td>embora, ainda que, mesmo que, apesar de</td></tr>
+        <tr><td>Condição</td><td>se, desde que, caso</td></tr>
+        <tr><td>Finalidade</td><td>para que, a fim de que</td></tr>
+        <tr><td>Explicação</td><td>isto é, ou seja, a saber</td></tr>
+      </table>
+    </div>
+    <div class="pegadinha"><b>Pegadinhas:</b> "embora" introduz concessão, não causa. "Como" pode ser causa ou comparação, dependendo do contexto. Na reescrita, trocar um conectivo ou mudar a voz pode alterar o sentido; a questão costuma pedir a única alternativa que <b>preserva</b> o sentido original.</div>
+  </article>
+
+  <!-- QUESTÕES DIA 1 -->
+  <article class="card" id="questoes-dia-1">
+    <span class="tag">Fixação · 15 a 20 min</span>
+    <h3>Questões de hoje</h3>
+    <p class="small">Resolva primeiro sem olhar. Toque em "Ver resposta e comentário" para conferir.</p>
+
+    <div class="q">
+      <div class="num">Contabilidade · 01</div>
+      <p class="enunciado">As características qualitativas fundamentais da informação contábil-financeira são:</p>
+      <ul class="alts">
+        <li>A) comparabilidade e tempestividade.</li>
+        <li>B) relevância e representação fidedigna.</li>
+        <li>C) verificabilidade e compreensibilidade.</li>
+        <li>D) confiabilidade e prudência.</li>
+        <li>E) materialidade e consistência.</li>
+      </ul>
+      <details class="gab"><summary>Ver resposta e comentário</summary><div class="corpo"><p><span class="answer">B</span></p><p>Relevância e representação fidedigna são as duas características fundamentais. Comparabilidade, verificabilidade, tempestividade e compreensibilidade são de melhoria. Materialidade é aspecto da relevância.</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">Contabilidade · 02</div>
+      <p class="enunciado">Uma entidade tem Ativo de R$ 800.000 e Passivo exigível de R$ 950.000. Sua situação líquida é:</p>
+      <ul class="alts">
+        <li>A) positiva em R$ 150.000.</li>
+        <li>B) nula.</li>
+        <li>C) negativa em R$ 150.000, configurando passivo a descoberto.</li>
+        <li>D) positiva em R$ 950.000.</li>
+        <li>E) impossível de ser calculada com esses dados.</li>
+      </ul>
+      <details class="gab"><summary>Ver resposta e comentário</summary><div class="corpo"><p><span class="answer">C</span></p><p>PL = Ativo - Passivo = 800.000 - 950.000 = -150.000. Passivo maior que ativo é situação líquida deficitária, também chamada de passivo a descoberto.</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">Contabilidade · 03</div>
+      <p class="enunciado">Pelo regime de competência, a despesa de aluguel referente a dezembro de 2026, paga somente em janeiro de 2027, deve ser reconhecida:</p>
+      <ul class="alts">
+        <li>A) em janeiro de 2027, quando houver o desembolso.</li>
+        <li>B) em dezembro de 2026, no período a que se refere.</li>
+        <li>C) metade em dezembro e metade em janeiro.</li>
+        <li>D) apenas quando o contrato for encerrado.</li>
+        <li>E) no exercício seguinte ao do pagamento.</li>
+      </ul>
+      <details class="gab"><summary>Ver resposta e comentário</summary><div class="corpo"><p><span class="answer">B</span></p><p>O regime de competência reconhece receitas e despesas no período em que ocorrem os fatos geradores, independentemente do pagamento. Em dezembro, lança-se a despesa contra uma obrigação (aluguéis a pagar).</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">Contabilidade · 04</div>
+      <p class="enunciado">A compra de um equipamento à vista, em dinheiro, é classificada como:</p>
+      <ul class="alts">
+        <li>A) fato modificativo aumentativo, pois aumenta o ativo.</li>
+        <li>B) fato modificativo diminutivo, pois reduz o caixa.</li>
+        <li>C) fato permutativo, pois troca um ativo por outro sem alterar o patrimônio líquido.</li>
+        <li>D) fato misto, pois altera ativo e patrimônio líquido.</li>
+        <li>E) ato administrativo sem efeito contábil.</li>
+      </ul>
+      <details class="gab"><summary>Ver resposta e comentário</summary><div class="corpo"><p><span class="answer">C</span></p><p>Lançamento: débito em imobilizado e crédito em caixa, mesmo valor. Há permuta entre elementos do ativo, sem alteração do patrimônio líquido.</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">Contabilidade · 05</div>
+      <p class="enunciado">Assinale a conta que, em regra, apresenta saldo de natureza credora:</p>
+      <ul class="alts">
+        <li>A) Caixa.</li>
+        <li>B) Estoques.</li>
+        <li>C) Receita de serviços.</li>
+        <li>D) Despesa de salários.</li>
+        <li>E) Adiantamento a fornecedores.</li>
+      </ul>
+      <details class="gab"><summary>Ver resposta e comentário</summary><div class="corpo"><p><span class="answer">C</span></p><p>Contas de receita são de natureza credora. Ativo e despesa são devedoras. Passivo e patrimônio líquido são credores.</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">Direito Tributário · 06</div>
+      <p class="enunciado">Sobre a competência tributária, assinale a afirmativa correta:</p>
+      <ul class="alts">
+        <li>A) Pode ser delegada a outro ente federado por convênio.</li>
+        <li>B) É indelegável, mas as funções de arrecadar ou fiscalizar tributos podem ser atribuídas a outra pessoa jurídica de direito público.</li>
+        <li>C) Pode ser delegada a empresa privada, que passa a ter competência para instituir tributos.</li>
+        <li>D) Extingue-se se o ente não instituir o tributo em cinco anos.</li>
+        <li>E) Pode ser avocada pelo Supremo Tribunal Federal.</li>
+      </ul>
+      <details class="gab"><summary>Ver resposta e comentário</summary><div class="corpo"><p><span class="answer">B</span></p><p>CTN, art. 7º: a competência para instituir é indelegável. Delega-se apenas a capacidade tributária ativa, ou seja, funções de arrecadar, fiscalizar ou executar a legislação. O não exercício não transfere a competência (art. 8º).</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">Direito Tributário · 07</div>
+      <p class="enunciado">A proibição de cobrar tributos no mesmo exercício financeiro em que foi publicada a lei que os instituiu ou majorou não se aplica a qual tributo?</p>
+      <ul class="alts">
+        <li>A) Imposto sobre a Renda.</li>
+        <li>B) IPTU.</li>
+        <li>C) IPI.</li>
+        <li>D) ICMS.</li>
+        <li>E) ISS.</li>
+      </ul>
+      <details class="gab"><summary>Ver resposta e comentário</summary><div class="corpo"><p><span class="answer">C</span></p><p>O art. 150, § 1º, da CF dispensa a anterioridade de exercício para II, IE, IPI, IOF, empréstimo compulsório para calamidade ou guerra e impostos extraordinários de guerra. Atenção: o IPI continua sujeito à noventena (art. 150, III, c).</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">Direito Tributário · 08</div>
+      <p class="enunciado">A imunidade recíproca prevista no art. 150, VI, a, da Constituição Federal:</p>
+      <ul class="alts">
+        <li>A) aplica-se somente à União.</li>
+        <li>B) estende-se às autarquias e às fundações públicas mantidas pelo Poder Público, quanto ao patrimônio, à renda e aos serviços vinculados às finalidades essenciais ou delas decorrentes.</li>
+        <li>C) protege as empresas estatais que exploram atividade econômica em concorrência com a iniciativa privada.</li>
+        <li>D) alcança também as fundações privadas em geral.</li>
+        <li>E) impede a cobrança de taxas pelos entes públicos.</li>
+      </ul>
+      <details class="gab"><summary>Ver resposta e comentário</summary><div class="corpo"><p><span class="answer">B</span></p><p>Art. 150, § 2º: a imunidade recíproca é extensiva às autarquias e fundações públicas, e, com a EC 132/2023, à empresa pública prestadora de serviço postal. O § 3º afasta a proteção quando houver exploração de atividade econômica. A imunidade é de impostos, não alcança taxas e contribuições em geral.</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">Direito Tributário · 09</div>
+      <p class="enunciado">Conforme o art. 150, § 1º, da Constituição Federal, a vedação da alínea c do inciso III (noventena) não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, III e V, e 154, II. Entre os tributos abaixo, está nessa exceção o:</p>
+      <ul class="alts">
+        <li>A) IPI.</li>
+        <li>B) ITR.</li>
+        <li>C) Imposto sobre a Renda.</li>
+        <li>D) ICMS.</li>
+        <li>E) IPTU.</li>
+      </ul>
+      <details class="gab"><summary>Ver resposta e comentário</summary><div class="corpo"><p><span class="answer">C</span></p><p>O art. 153, III, é o Imposto de Renda, que não se sujeita à noventena, embora espere o exercício seguinte. O IPI está apenas na exceção da alínea b, então continua sujeito aos 90 dias. O IPTU aparece só quanto à fixação da base de cálculo, não como exceção geral.</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">Direito Tributário · 10</div>
+      <p class="enunciado">Assinale a alternativa que NÃO corresponde a uma norma complementar da legislação tributária, nos termos do art. 100 do CTN:</p>
+      <ul class="alts">
+        <li>A) Atos normativos expedidos pelas autoridades administrativas.</li>
+        <li>B) Decisões de órgãos administrativos a que a lei atribua eficácia normativa.</li>
+        <li>C) Práticas reiteradamente observadas pelas autoridades administrativas.</li>
+        <li>D) Convênios celebrados entre União, Estados, Distrito Federal e Municípios.</li>
+        <li>E) Lei ordinária em sentido estrito.</li>
+      </ul>
+      <details class="gab"><summary>Ver resposta e comentário</summary><div class="corpo"><p><span class="answer">E</span></p><p>O art. 100 lista atos normativos, decisões com eficácia normativa, práticas reiteradas e convênios. A lei é fonte principal da legislação tributária (art. 96), não norma complementar.</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">Português · 11</div>
+      <p class="enunciado">Leia: "A tecnologia não elimina a necessidade de interpretação: dados abundantes produzem conclusões frágeis quando lidos sem contexto. Por isso, quem analisa precisa distinguir o que o número mostra do que se deseja que ele prove."<br><br>De acordo com o texto, a produção de conclusões frágeis decorre, sobretudo:</p>
+      <ul class="alts">
+        <li>A) da escassez de dados disponíveis.</li>
+        <li>B) da leitura dos dados sem contexto.</li>
+        <li>C) da incapacidade técnica dos analistas.</li>
+        <li>D) do excesso de interpretação.</li>
+        <li>E) da falta de tecnologia adequada.</li>
+      </ul>
+      <details class="gab"><summary>Ver resposta e comentário</summary><div class="corpo"><p><span class="answer">B</span></p><p>O texto afirma que os dados são abundantes e que as conclusões são frágeis "quando lidos sem contexto". A causa está expressa. As demais alternativas contradizem o texto (A, E) ou acrescentam causas que ele não afirma (C, D).</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">Português · 12</div>
+      <p class="enunciado">No trecho "do que se deseja que ele prove", o pronome "ele" refere-se a:</p>
+      <ul class="alts">
+        <li>A) contexto.</li>
+        <li>B) número.</li>
+        <li>C) quem analisa.</li>
+        <li>D) tecnologia.</li>
+        <li>E) conclusões.</li>
+      </ul>
+      <details class="gab"><summary>Ver resposta e comentário</summary><div class="corpo"><p><span class="answer">B</span></p><p>Coesão anafórica: "ele" retoma "o número", o dado que alguém deseja usar para provar algo.</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">Português · 13</div>
+      <p class="enunciado">Um texto que organiza as ideias em tese, argumentos e conclusão, com o objetivo de convencer o leitor, é predominantemente:</p>
+      <ul class="alts">
+        <li>A) narrativo.</li>
+        <li>B) descritivo.</li>
+        <li>C) argumentativo.</li>
+        <li>D) injuntivo.</li>
+        <li>E) dialogal.</li>
+      </ul>
+      <details class="gab"><summary>Ver resposta e comentário</summary><div class="corpo"><p><span class="answer">C</span></p><p>Tese, argumentos e conclusão são a estrutura da argumentação. Narração trabalha com sequência de ações; descrição, com características simultâneas; injunção, com instruções.</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">Português · 14</div>
+      <p class="enunciado">No trecho "Sistemas tributários modernos precisam ser previsíveis para que o contribuinte planeje seus negócios", a expressão em destaque introduz ideia de:</p>
+      <ul class="alts">
+        <li>A) causa.</li>
+        <li>B) finalidade.</li>
+        <li>C) concessão.</li>
+        <li>D) consequência.</li>
+        <li>E) condição.</li>
+      </ul>
+      <details class="gab"><summary>Ver resposta e comentário</summary><div class="corpo"><p><span class="answer">B</span></p><p>"Para que" introduz finalidade: ser previsível serve ao objetivo de permitir planejamento. Consequência viria com "de modo que" ou "tanto que"; causa, com "porque".</p></div></details>
+    </div>
+  </article>
+
+  <div class="card" id="bolso-hoje" style="background:#f7faf8">
+    <span class="tag">Resumo de bolso</span>
+    <h3>Para reler no ônibus ou antes de dormir</h3>
+    <ul>
+      <li><b>Fundamentais:</b> relevância + representação fidedigna. <b>Melhoria:</b> comparabilidade, verificabilidade, tempestividade, compreensibilidade.</li>
+      <li><b>Ativo = Passivo + PL.</b> Passivo maior que ativo: passivo a descoberto.</li>
+      <li><b>Competência:</b> reconhece quando ocorre, não quando o caixa se move.</li>
+      <li><b>Competência tributária é indelegável.</b> Delega-se arrecadar e fiscalizar (capacidade tributária ativa).</li>
+      <li><b>II, IE, IPI e IOF</b> não esperam o exercício seguinte; o IPI ainda espera 90 dias. <b>IR, II, IE e IOF</b> não esperam os 90 dias.</li>
+      <li><b>Imunidade recíproca</b> vale para impostos e alcança autarquias e fundações públicas nas finalidades essenciais.</li>
+      <li><b>Inferência</b> é o que decorre do texto, não o que se imagina.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================== DIA 2 ============================== -->
+<section id="amanha">
+  <div class="dayhead">
+    <div class="kicker">Dia 2 · Sábado, 19 de dezembro</div>
+    <h2>Prática contábil, Fluência em Dados e diagnóstico</h2>
+    <p>Hoje você transforma conceitos em lançamentos, abre a disciplina em que sua formação é vantagem e fecha com um diagnóstico de 15 questões.</p>
+  </div>
+
+  <div class="schedule">
+    <div class="slot"><div class="time">1h00</div><div class="what"><b>Contabilidade II</b>Fatos contábeis, contas, escrituração e balancete</div></div>
+    <div class="slot"><div class="time">1h00</div><div class="what"><b>Fluência em Dados</b>Conceitos, governança, qualidade e versionamento</div></div>
+    <div class="slot"><div class="time">1h00</div><div class="what"><b>Simulado diagnóstico</b>15 questões para medir o ponto de partida</div></div>
+  </div>
+
+  <!-- CONTABILIDADE II -->
+  <article class="card" id="contabilidade-2">
+    <span class="tag">Bloco 1 · 1h00</span><span class="tag gold">Contabilidade · 12 questões no edital</span>
+    <h3>Contabilidade II: fatos, escrituração e balancete</h3>
+    <p class="small"><b>No edital:</b> fatos contábeis e variações patrimoniais; sistema de contas, contas patrimoniais e de resultado, plano de contas; escrituração, partidas dobradas, lançamento contábil; livros obrigatórios e SPED Contábil; balancete de verificação.</p>
+
+    <h4>1. Fatos contábeis e variação do patrimônio líquido</h4>
+    <div class="tablewrap narrow">
+      <table>
+        <tr><th>Tipo</th><th>O que faz</th><th>Exemplo</th></tr>
+        <tr><td><b>Permutativo</b></td><td>Troca elementos sem alterar o PL.</td><td>Compra de equipamento à vista; pagamento a fornecedor; recebimento de duplicata.</td></tr>
+        <tr><td><b>Modificativo aumentativo</b></td><td>Aumenta o PL (receita).</td><td>Reconhecimento de receita de serviços; venda à vista com lucro.</td></tr>
+        <tr><td><b>Modificativo diminutivo</b></td><td>Reduz o PL (despesa).</td><td>Pagamento de aluguel; reconhecimento de despesa com salários.</td></tr>
+        <tr><td><b>Misto</b></td><td>Permuta e modificação ao mesmo tempo.</td><td>Venda à vista de mercadoria: entra caixa, sai estoque e aparece o lucro.</td></tr>
+      </table>
+    </div>
+
+    <h4>2. Sistema de contas</h4>
+    <ul>
+      <li><b>Patrimoniais:</b> ativo (saldo devedor), passivo e patrimônio líquido (saldo credor).</li>
+      <li><b>De resultado:</b> receitas (credoras) e despesas (devedoras). São encerradas no fim do período.</li>
+      <li><b>Retificadoras:</b> reduzem o saldo de outra conta. Exemplos: depreciação acumulada, provisão para créditos de liquidação duvidosa, ações em tesouraria, prejuízos acumulados.</li>
+      <li><b>Sintéticas x analíticas:</b> sintéticas somam grupos; analíticas recebem lançamentos.</li>
+      <li><b>Plano de contas:</b> conjunto organizado de contas, com função, dinâmica e estrutura.</li>
+    </ul>
+
+    <h4>3. Escrituração e partidas dobradas</h4>
+    <ul>
+      <li><b>Partidas dobradas:</b> todo débito corresponde a um crédito de igual valor. Total de débitos é sempre igual ao total de créditos.</li>
+      <li><b>Lançamento:</b> registra data, contas devedoras, contas credoras, histórico e valor.</li>
+      <li><b>Livro Diário:</b> registra todos os lançamentos em ordem cronológica.</li>
+      <li><b>Livro Razão:</b> agrupa os lançamentos por conta, permitindo apurar saldos.</li>
+      <li><b>SPED Contábil:</b> Escrituração Contábil Digital (ECD) e Escrituração Contábil Fiscal (ECF).</li>
+    </ul>
+    <div class="tablewrap narrow">
+      <table>
+        <tr><th>Operação</th><th>Débito</th><th>Crédito</th></tr>
+        <tr><td>Integralização de capital de R$ 50.000 em dinheiro</td><td>Caixa</td><td>Capital social</td></tr>
+        <tr><td>Compra de mercadoria à vista por R$ 1.000</td><td>Estoque</td><td>Caixa</td></tr>
+        <tr><td>Venda à vista por R$ 2.500 de mercadoria que custou R$ 1.500</td><td>Caixa</td><td>Receita de vendas</td></tr>
+        <tr><td>Baixa do estoque vendido</td><td>Custo das mercadorias vendidas</td><td>Estoque</td></tr>
+        <tr><td>Pagamento de aluguel de R$ 2.000</td><td>Despesa de aluguel</td><td>Caixa</td></tr>
+      </table>
+    </div>
+
+    <h4>4. Balancete de verificação</h4>
+    <p>É uma relação de contas com os saldos devedores e credores. Sua finalidade principal é verificar a igualdade entre débitos e créditos. Ele <b>não garante</b> que não existam erros: omissão de lançamento, lançamento em conta errada ou troca de valores entre contas com a mesma natureza podem manter as somas iguais.</p>
+    <div class="pegadinha"><b>Pegadinha:</b> se o balancete fecha, a contabilidade está equilibrada, mas não necessariamente correta. E o balancete não apura lucro; quem apura resultado é a Demonstração do Resultado do Exercício.</div>
+  </article>
+
+  <!-- FLUÊNCIA EM DADOS -->
+  <article class="card" id="fluencia-1">
+    <span class="tag">Bloco 2 · 1h00</span><span class="tag blue">Fluência em Dados · 10 questões no edital</span>
+    <h3>Fluência em Dados: a base que joga a seu favor</h3>
+    <p class="small"><b>No edital:</b> conceitos, atributos, métricas e transformação de dados; análise de dados (analytics, agrupamentos, tendências, projeções); visualização; governança; qualidade; versionamento de códigos; SQL, Python, R; bancos; big data; nuvem; ciência de dados. Hoje: o bloco conceitual e de gestão. Os demais voltam nas próximas semanas.</p>
+
+    <h4>1. Dado, informação e conhecimento</h4>
+    <ul>
+      <li><b>Dado:</b> registro bruto, símbolo ou fato isolado, sem contexto (ex.: "3.450").</li>
+      <li><b>Informação:</b> dado contextualizado, com significado (ex.: "arrecadação de dezembro: R$ 3.450 milhões").</li>
+      <li><b>Conhecimento:</b> informação combinada com experiência e modelo para apoiar decisão.</li>
+    </ul>
+    <div class="tablewrap narrow">
+      <table>
+        <tr><th>Atributo do dado</th><th>Exemplos</th></tr>
+        <tr><td>Tipo e formato</td><td>Numérico, categórico, data e hora, booleano, geográfico; texto, inteiro, decimal, JSON, CSV, Parquet.</td></tr>
+        <tr><td>Estrutura</td><td>Estruturado (tabelas), semiestruturado (XML, JSON), não estruturado (vídeo, áudio, texto livre).</td></tr>
+        <tr><td>Domínio</td><td>Conjunto de valores válidos, por exemplo UF com duas letras.</td></tr>
+        <tr><td>Granularidade</td><td>Nível de detalhe: por contribuinte, por município, por mês.</td></tr>
+        <tr><td>Sensibilidade</td><td>Dados pessoais e dados pessoais sensíveis (LGPD).</td></tr>
+      </table>
+    </div>
+
+    <h4>2. Métricas de qualidade</h4>
+    <div class="tablewrap narrow">
+      <table>
+        <tr><th>Dimensão</th><th>Pergunta que responde</th><th>Métrica de exemplo</th></tr>
+        <tr><td>Completude</td><td>Os campos obrigatórios estão preenchidos?</td><td>Preenchidos dividido pelo total de registros.</td></tr>
+        <tr><td>Acuracidade (exatidão)</td><td>O valor corresponde à realidade?</td><td>Registros corretos dividido pelo total.</td></tr>
+        <tr><td>Consistência</td><td>O mesmo dado concorda entre sistemas e datas?</td><td>Divergências entre bases.</td></tr>
+        <tr><td>Unicidade</td><td>Existe duplicidade?</td><td>Distintos dividido pelo total.</td></tr>
+        <tr><td>Validade</td><td>O dado respeita formato, domínio e regra?</td><td>Registros fora do padrão.</td></tr>
+        <tr><td>Tempestividade</td><td>O dado chega a tempo de ser útil?</td><td>Atraso entre o evento e a disponibilização.</td></tr>
+      </table>
+    </div>
+    <div class="pegadinha"><b>Completude x acuracidade:</b> um campo pode estar preenchido e errado. Preenchido é completude; correto é acuracidade.</div>
+
+    <h4>3. Transformação e análise de dados</h4>
+    <ul>
+      <li><b>Transformação (ETL):</b> Extração, Transformação e Carregamento. No ELT, a transformação ocorre depois de carregar. Inclui limpeza, padronização, deduplicação, normalização, enriquecimento e agregação.</li>
+      <li><b>Tipos de analytics:</b> descritiva (o que aconteceu), diagnóstica (por que aconteceu), preditiva (o que vai acontecer), prescritiva (o que fazer).</li>
+      <li><b>Agrupamentos (clusters):</b> técnica não supervisionada que reúne registros parecidos; não prova relação de causa.</li>
+      <li><b>Tendências, sazonalidade e projeções:</b> tendência é a direção de longo prazo; sazonalidade repete em ciclos; projeção extrapola com base em modelo.</li>
+    </ul>
+
+    <h4>4. Governança de dados</h4>
+    <p>É o conjunto de papéis, políticas, processos e métricas que garante que os dados sejam geridos como ativo e usados com qualidade, segurança e conformidade.</p>
+    <div class="tablewrap narrow">
+      <table>
+        <tr><th>Modelo</th><th>Como funciona</th><th>Prós e contras</th></tr>
+        <tr><td><b>Centralizada</b></td><td>Um escritório ou equipe central concentra as decisões sobre os dados.</td><td>Padronização e consistência; mais lentidão e distância do negócio.</td></tr>
+        <tr><td><b>Compartilhada</b></td><td>O centro define diretrizes e as áreas dividem responsabilidades na execução.</td><td>Equilíbrio; exige governança de papéis bem definida.</td></tr>
+        <tr><td><b>Federada</b></td><td>Cada área de negócio é dona dos seus dados e decide localmente, seguindo diretrizes comuns.</td><td>Agilidade e proximidade do negócio; risco de padrões divergentes e duplicidade.</td></tr>
+      </table>
+    </div>
+    <ul class="pill-row" style="margin-top:4px">
+      <li class="pill">Patrocinador executivo: accountable</li>
+      <li class="pill">Conselho de governança: diretrizes</li>
+      <li class="pill">Data steward: responsabilidade operacional</li>
+      <li class="pill">Data custodian: TI e infraestrutura</li>
+      <li class="pill">Usuários: consumo correto</li>
+    </ul>
+
+    <h4>5. Versionamento de código</h4>
+    <p><b>Git</b> é um sistema de controle de versão distribuído: cada desenvolvedor tem o histórico completo. O fluxo local passa por três estados: diretório de trabalho, área de preparação (<i>staging</i>) e repositório.</p>
+    <div class="tablewrap narrow">
+      <table>
+        <tr><th>Comando</th><th>Para que serve</th></tr>
+        <tr><td><code>git init</code> / <code>git clone</code></td><td>Inicia um repositório ou copia um remoto.</td></tr>
+        <tr><td><code>git status</code></td><td>Mostra arquivos modificados e preparados.</td></tr>
+        <tr><td><code>git add</code></td><td>Leva alterações para a área de preparação.</td></tr>
+        <tr><td><code>git commit -m "msg"</code></td><td>Grava um retrato no repositório local.</td></tr>
+        <tr><td><code>git log</code></td><td>Exibe o histórico de commits.</td></tr>
+        <tr><td><code>git branch</code> / <code>git switch</code></td><td>Cria e troca de ramo.</td></tr>
+        <tr><td><code>git merge</code></td><td>Integra ramos.</td></tr>
+        <tr><td><code>git pull</code> / <code>git push</code> / <code>git fetch</code></td><td>Atualiza do remoto, envia ao remoto e busca sem integrar.</td></tr>
+        <tr><td><code>git revert</code> / <code>git reset</code></td><td>Desfaz de forma segura ou reescreve o histórico local.</td></tr>
+      </table>
+    </div>
+    <div class="pegadinha"><b>Pegadinhas:</b> <code>commit</code> é local; quem envia ao servidor é <code>push</code>. <code>git add</code> não salva nada no histórico. Governança federada não é o mesmo que centralizada. Cluster não estabelece causalidade.</div>
+  </article>
+
+  <!-- SIMULADO -->
+  <article class="card" id="simulado-1">
+    <span class="tag">Bloco 3 · 1h00</span><span class="tag gold">Simulado diagnóstico · 15 questões</span>
+    <h3>Diagnóstico: onde você está depois de dois dias</h3>
+    <p class="small">FGV: cinco alternativas, uma correta. Faça em até 40 minutos, sem consultar. Depois corrija e anote cada erro no caderno com três campos: o que errei, por que errei, regra correta.</p>
+
+    <div class="q">
+      <div class="num">01 · Contabilidade</div>
+      <p class="enunciado">Uma empresa compra mercadorias para revenda por R$ 10.000, metade à vista e metade a prazo. O fato contábil é:</p>
+      <ul class="alts">
+        <li>A) modificativo aumentativo, pois aumenta o ativo.</li>
+        <li>B) permutativo, pois aumenta o ativo e o passivo sem alterar o patrimônio líquido.</li>
+        <li>C) modificativo diminutivo, pois reduz o caixa.</li>
+        <li>D) misto, pois altera o patrimônio líquido.</li>
+        <li>E) não gera lançamento até o pagamento.</li>
+      </ul>
+      <details class="gab"><summary>Ver gabarito e comentário</summary><div class="corpo"><p><span class="answer">B</span></p><p>Débito em estoques de R$ 10.000; crédito em caixa de R$ 5.000 e em fornecedores de R$ 5.000. Ativo e passivo aumentam no mesmo valor, sem efeito no PL: fato permutativo.</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">02 · Contabilidade</div>
+      <p class="enunciado">Sobre o balancete de verificação, é correto afirmar que:</p>
+      <ul class="alts">
+        <li>A) apura o lucro do exercício.</li>
+        <li>B) verifica a igualdade entre débitos e créditos, sem garantir a ausência de erros.</li>
+        <li>C) substitui o balanço patrimonial.</li>
+        <li>D) comprova que a contabilidade está correta.</li>
+        <li>E) lista apenas contas patrimoniais.</li>
+      </ul>
+      <details class="gab"><summary>Ver gabarito e comentário</summary><div class="corpo"><p><span class="answer">B</span></p><p>O balancete relaciona saldos devedores e credores e demonstra equilíbrio. Erros como omissão de lançamento ou contas trocadas podem manter o equilíbrio. Ele inclui contas patrimoniais e de resultado.</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">03 · Contabilidade</div>
+      <p class="enunciado">A conta depreciação acumulada é classificada como:</p>
+      <ul class="alts">
+        <li>A) conta de resultado credora.</li>
+        <li>B) conta retificadora do ativo, com saldo credor.</li>
+        <li>C) conta do passivo exigível.</li>
+        <li>D) conta do patrimônio líquido.</li>
+        <li>E) conta retificadora do passivo, com saldo devedor.</li>
+      </ul>
+      <details class="gab"><summary>Ver gabarito e comentário</summary><div class="corpo"><p><span class="answer">B</span></p><p>Depreciação acumulada reduz o saldo do imobilizado. É conta retificadora do ativo, de natureza credora. A despesa de depreciação é que vai para o resultado.</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">04 · Contabilidade</div>
+      <p class="enunciado">Uma empresa recebe R$ 20.000 em dezembro de 2026 por um serviço que será prestado em janeiro de 2027. Pelo regime de competência, a receita deve ser reconhecida:</p>
+      <ul class="alts">
+        <li>A) em dezembro de 2026, pelo recebimento.</li>
+        <li>B) em janeiro de 2027, quando o serviço for prestado.</li>
+        <li>C) metade em cada mês.</li>
+        <li>D) somente quando o cliente aprovar o serviço.</li>
+        <li>E) no exercício seguinte ao pagamento.</li>
+      </ul>
+      <details class="gab"><summary>Ver gabarito e comentário</summary><div class="corpo"><p><span class="answer">B</span></p><p>Em dezembro o recebimento gera caixa e uma obrigação (receita antecipada, passivo). A receita é reconhecida em janeiro, quando o serviço é prestado.</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">05 · Fluência em Dados</div>
+      <p class="enunciado">Em um modelo de governança de dados federado, a responsabilidade pela governança:</p>
+      <ul class="alts">
+        <li>A) concentra-se em um único escritório central para todos os dados.</li>
+        <li>B) é de cada área de negócio sobre os seus dados, seguindo diretrizes comuns.</li>
+        <li>C) é exclusiva da equipe de tecnologia da informação.</li>
+        <li>D) é do usuário final, sem diretrizes.</li>
+        <li>E) é terceirizada para o provedor de nuvem.</li>
+      </ul>
+      <details class="gab"><summary>Ver gabarito e comentário</summary><div class="corpo"><p><span class="answer">B</span></p><p>No modelo federado, cada unidade de negócio é dona dos seus dados e responde pela governança, sob diretrizes comuns. A opção A descreve o modelo centralizado.</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">06 · Fluência em Dados</div>
+      <p class="enunciado">A dimensão da qualidade de dados que mede a proporção de registros com os campos obrigatórios preenchidos é:</p>
+      <ul class="alts">
+        <li>A) acuracidade.</li>
+        <li>B) completude.</li>
+        <li>C) consistência.</li>
+        <li>D) tempestividade.</li>
+        <li>E) unicidade.</li>
+      </ul>
+      <details class="gab"><summary>Ver gabarito e comentário</summary><div class="corpo"><p><span class="answer">B</span></p><p>Completude olha o preenchimento. Acuracidade olha se o valor está correto. Unicidade olha duplicidade. Tempestividade olha prazo.</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">07 · Fluência em Dados</div>
+      <p class="enunciado">O tipo de análise de dados que procura explicar por que algo aconteceu é a análise:</p>
+      <ul class="alts">
+        <li>A) descritiva.</li>
+        <li>B) diagnóstica.</li>
+        <li>C) preditiva.</li>
+        <li>D) prescritiva.</li>
+        <li>E) exploratória.</li>
+      </ul>
+      <details class="gab"><summary>Ver gabarito e comentário</summary><div class="corpo"><p><span class="answer">B</span></p><p>Descritiva: o que aconteceu. Diagnóstica: por que aconteceu. Preditiva: o que vai acontecer. Prescritiva: o que fazer.</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">08 · Fluência em Dados</div>
+      <p class="enunciado">No Git, o comando que registra no repositório local as alterações que já estão na área de preparação é:</p>
+      <ul class="alts">
+        <li>A) git add</li>
+        <li>B) git commit</li>
+        <li>C) git push</li>
+        <li>D) git clone</li>
+        <li>E) git fetch</li>
+      </ul>
+      <details class="gab"><summary>Ver gabarito e comentário</summary><div class="corpo"><p><span class="answer">B</span></p><p><code>git add</code> prepara; <code>git commit</code> grava localmente; <code>git push</code> envia ao remoto; <code>git fetch</code> busca sem integrar.</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">09 · Direito Tributário</div>
+      <p class="enunciado">Conforme o art. 3º do CTN, tributo é toda prestação pecuniária compulsória que:</p>
+      <ul class="alts">
+        <li>A) constitui sanção de ato ilícito.</li>
+        <li>B) não constitui sanção de ato ilícito, é instituída em lei e cobrada mediante atividade administrativa plenamente vinculada.</li>
+        <li>C) é cobrada por atividade administrativa discricionária.</li>
+        <li>D) pode ser exigida independentemente de lei.</li>
+        <li>E) decorre de contrato entre as partes.</li>
+      </ul>
+      <details class="gab"><summary>Ver gabarito e comentário</summary><div class="corpo"><p><span class="answer">B</span></p><p>O conceito legal exige quatro traços: prestação pecuniária, compulsória, que não seja sanção de ato ilícito, instituída em lei e cobrada por atividade administrativa plenamente vinculada.</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">10 · Direito Tributário</div>
+      <p class="enunciado">Assinale a atividade que NÃO pode ser delegada pelo ente competente:</p>
+      <ul class="alts">
+        <li>A) Fiscalizar tributos.</li>
+        <li>B) Arrecadar tributos.</li>
+        <li>C) Instituir tributos.</li>
+        <li>D) Executar decisões administrativas em matéria tributária.</li>
+        <li>E) Executar leis tributárias.</li>
+      </ul>
+      <details class="gab"><summary>Ver gabarito e comentário</summary><div class="corpo"><p><span class="answer">C</span></p><p>Instituir tributo é competência indelegável, que só a lei do ente competente exerce. As funções administrativas de arrecadar, fiscalizar e executar podem ser atribuídas a outra pessoa jurídica de direito público (CTN, art. 7º).</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">11 · Direito Tributário</div>
+      <p class="enunciado">A exigência de lei que estabeleça a instituição ou a majoração de tributo corresponde ao princípio da:</p>
+      <ul class="alts">
+        <li>A) isonomia.</li>
+        <li>B) legalidade.</li>
+        <li>C) anterioridade.</li>
+        <li>D) noventena.</li>
+        <li>E) vedação ao confisco.</li>
+      </ul>
+      <details class="gab"><summary>Ver gabarito e comentário</summary><div class="corpo"><p><span class="answer">B</span></p><p>Legalidade (CF, art. 150, I): exigir ou aumentar tributo sem lei que o estabeleça é vedado. Anterioridade e noventena tratam do momento da cobrança; isonomia, da igualdade; confisco, do limite quantitativo.</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">12 · Português</div>
+      <p class="enunciado">Leia: "Não há contradição entre previsibilidade e complexidade. Sistemas tributários modernos precisam ser previsíveis para que o contribuinte planeje seus negócios, mas complexos o suficiente para alcançar operações novas. O equilíbrio é frágil: regras simples demais abrem brechas; regras excessivas engessam a economia."<br><br>A principal tensão apontada pelo texto é entre:</p>
+      <ul class="alts">
+        <li>A) arrecadação e sonegação.</li>
+        <li>B) previsibilidade e complexidade.</li>
+        <li>C) tecnologia e burocracia.</li>
+        <li>D) economia e política.</li>
+        <li>E) contribuinte e fisco.</li>
+      </ul>
+      <details class="gab"><summary>Ver gabarito e comentário</summary><div class="corpo"><p><span class="answer">B</span></p><p>O texto abre dizendo que não há contradição entre previsibilidade e complexidade e discute como equilibrar as duas. As demais alternativas não são o eixo do texto.</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">13 · Português</div>
+      <p class="enunciado">No trecho "para que o contribuinte planeje seus negócios", a expressão destacada introduz ideia de:</p>
+      <ul class="alts">
+        <li>A) causa.</li>
+        <li>B) finalidade.</li>
+        <li>C) concessão.</li>
+        <li>D) consequência.</li>
+        <li>E) condição.</li>
+      </ul>
+      <details class="gab"><summary>Ver gabarito e comentário</summary><div class="corpo"><p><span class="answer">B</span></p><p>"Para que" indica propósito, finalidade. Ser previsível serve ao objetivo de permitir o planejamento.</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">14 · Revisão de Contabilidade</div>
+      <p class="enunciado">A equação fundamental do patrimônio é:</p>
+      <ul class="alts">
+        <li>A) Ativo = Passivo - Patrimônio Líquido.</li>
+        <li>B) Ativo = Passivo + Patrimônio Líquido.</li>
+        <li>C) Patrimônio Líquido = Ativo + Passivo.</li>
+        <li>D) Ativo + Passivo = Patrimônio Líquido.</li>
+        <li>E) Passivo = Ativo + Patrimônio Líquido.</li>
+      </ul>
+      <details class="gab"><summary>Ver gabarito e comentário</summary><div class="corpo"><p><span class="answer">B</span></p><p>Os recursos totais (ativo) são financiados por capital de terceiros (passivo) e capital próprio (patrimônio líquido).</p></div></details>
+    </div>
+
+    <div class="q">
+      <div class="num">15 · Revisão de Contabilidade</div>
+      <p class="enunciado">A situação em que o passivo exigível supera o ativo denomina-se:</p>
+      <ul class="alts">
+        <li>A) situação líquida positiva.</li>
+        <li>B) situação líquida nula.</li>
+        <li>C) passivo a descoberto.</li>
+        <li>D) reserva de lucros.</li>
+        <li>E) capital social.</li>
+      </ul>
+      <details class="gab"><summary>Ver gabarito e comentário</summary><div class="corpo"><p><span class="answer">C</span></p><p>Quando Ativo menor que Passivo, o PL é negativo e aparece como conta redutora no patrimônio líquido: passivo a descoberto.</p></div></details>
+    </div>
+
+    <div class="mnemo"><b>Como ler seu resultado:</b> 12 a 15 acertos: excelente ponto de partida, mantenha o ritmo. 8 a 11: base boa, reforce as disciplinas com mais erros. Até 7: normal em início de preparação, refaça os blocos de hoje antes de avançar.</div>
+  </article>
+
+  <div class="card" id="bolso-amanha" style="background:#f7faf8">
+    <span class="tag">Resumo de bolso</span>
+    <h3>Para reler no ônibus ou antes de dormir</h3>
+    <ul>
+      <li><b>Permutativo</b> não mexe no PL. <b>Modificativo</b> mexe (receita aumenta, despesa reduz). <b>Misto</b> faz os dois.</li>
+      <li><b>Débito = crédito.</b> Partidas dobradas. Diário registra, Razão agrupa.</li>
+      <li><b>Balancete fecha, mas não prova acerto.</b></li>
+      <li><b>Governança:</b> centralizada decide no centro; compartilhada divide; federada descentraliza sob diretrizes comuns.</li>
+      <li><b>Qualidade:</b> completude (preenchido), acuracidade (correto), consistência (concorda), unicidade (não duplica), validade (regra), tempestividade (prazo).</li>
+      <li><b>Analytics:</b> descritiva, diagnóstica, preditiva, prescritiva.</li>
+      <li><b>Git:</b> add prepara, commit grava local, push envia ao remoto.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================== MÉTODO ============================== -->
+<section id="metodo">
+  <div class="dayhead">
+    <div class="kicker">Como estudar</div>
+    <h2>Rotina e próximos passos</h2>
+    <p>O material só rende com repetição espaçada e caderno de erros.</p>
+  </div>
+
+  <article class="card">
+    <span class="tag">Método</span>
+    <h3>Ciclo de cada bloco de teoria</h3>
+    <ol>
+      <li><b>Ler o resumo</b> com a lei ao lado (CF ou CTN nos blocos de hoje).</li>
+      <li><b>Resolver as questões</b> sem consultar e antes de ver o gabarito.</li>
+      <li><b>Anotar cada erro</b> no caderno com três campos: o que errei, por que errei, regra correta.</li>
+      <li><b>Revisar</b> o caderno de erros em 1 dia, 7 dias e 30 dias.</li>
+    </ol>
+    <h4>Checklist dos dois dias</h4>
+    <ul class="checklist">
+      <li><input type="checkbox" id="c1"><label for="c1">Bloco 1 de hoje: li o resumo de Contabilidade e conferi a equação fundamental.</label></li>
+      <li><input type="checkbox" id="c2"><label for="c2">Bloco 2 de hoje: resolvi as questões de Direito Tributário sem consultar.</label></li>
+      <li><input type="checkbox" id="c3"><label for="c3">Bloco 3 de hoje: fiz as questões de Português e anotei os erros.</label></li>
+      <li><input type="checkbox" id="c4"><label for="c4">Amanhã: montei os lançamentos contábeis no papel antes de olhar a tabela.</label></li>
+      <li><input type="checkbox" id="c5"><label for="c5">Amanhã: revi os modelos de governança de dados e as dimensões de qualidade.</label></li>
+      <li><input type="checkbox" id="c6"><label for="c6">Amanhã: fiz o diagnóstico em até 40 minutos e registrei o resultado.</label></li>
+    </ul>
+    <h4>Plano para a semana que vem</h4>
+    <div class="nextgrid">
+      <div class="box"><b>Segunda, 21/12</b><br>Contabilidade: contas e plano de contas, com mais lançamentos. Abrem as inscrições no site da FGV.</div>
+      <div class="box"><b>Terça, 22/12</b><br>Português: coesão e coerência. Fluxo de caixa e demonstrações.</div>
+      <div class="box"><b>Quarta, 23/12</b><br>Direito Tributário: obrigação e crédito tributário. Exercícios mistos.</div>
+    </div>
+  </article>
+
+  <div class="card" style="background:#fffaf0;border-color:#efd9a7">
+    <span class="tag gold">Atenção</span>
+    <h3>Inscrição e prova</h3>
+    <ul>
+      <li><b>Inscrições:</b> de 21/12/2026 a 04/02/2027, taxa de R$ 230,00, no site <a href="https://conhecimento.fgv.br/concursos/rfb26">conhecimento.fgv.br/concursos/rfb26</a>.</li>
+      <li><b>Pagamento da taxa:</b> até 05/02/2027.</li>
+      <li><b>Prova:</b> data provável 21/03/2027, manhã (básicos e discursiva) e tarde (específicos).</li>
+      <li><b>Meta do plano:</b> 18 h por semana, 3 h por dia de segunda a sábado, domingo livre.</li>
+    </ul>
+  </div>
+</section>
+
+<footer id="fontes">
+  <div class="wrap" style="padding:0">
+    <p><b>Fontes e base legal.</b> Edital nº 1/2026 da Receita Federal do Brasil (FGV), publicado em 18/12/2026, e seu Anexo I. Constituição Federal de 1988, arts. 145 a 152 e 195. Código Tributário Nacional, Lei 5.172/1966, arts. 3º, 4º, 7º, 8º, 96 a 108. Lei 6.404/1976, arts. 177 a 182. Estrutura Conceitual para Relatório Financeiro e demais NBC TG do CFC. DAMA-DMBOK para conceitos de governança e qualidade de dados. Pro Git para comandos de versionamento.</p>
+    <p>Resumos elaborados para estudo. Em caso de divergência, prevalecem o edital, a lei e os pronunciamentos oficiais. Atualizado em 18/12/2026.</p>
+    <p><a href="#hoje">Voltar ao topo</a></p>
+  </div>
+</footer>
+
+</main>
+</body>
+</html>
